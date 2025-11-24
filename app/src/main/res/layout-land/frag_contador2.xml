@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.percent.PercentRelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/AlturaFragContadorHorizontal"
+    android:layout_height="match_parent"
+    >
+
+    <LinearLayout
+        android:id="@+id/player_header"
+        android:layout_width="match_parent"
+        app:layout_heightPercent="16%"
+        android:orientation="horizontal"
+        android:background="@color/cardCinza"
+        android:layout_marginTop="10dp"
+        android:layout_marginStart="@dimen/MargemMinimaCard"
+        android:layout_marginEnd="@dimen/MargemMinimaCard"
+        >
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:paddingEnd="@dimen/PaddingIconesContador"
+            android:paddingStart="@dimen/PaddingIconesContador"
+            android:src="@drawable/ic_player_mini"
+            />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:layout_weight="2"
+            >
+            <TextView
+                android:id="@+id/txt_nome_jogador"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                style="@style/MtgcTextView2"
+                android:textStyle="italic"
+                android:text="Renan R."
+                />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                style="@style/MtgcTextView2"
+                android:textStyle="italic"
+                android:text=" /"
+                />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                style="@style/MtgcTextView2branco"
+                android:textStyle="italic"
+                android:text="/ "
+                />
+            <TextView
+                android:id="@+id/txt_nome_deck"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                style="@style/MtgcTextView2branco"
+                android:textStyle="italic"
+                android:text="Eldrazi(Modern)"
+                />
+        </LinearLayout>
+        <ImageView
+            android:id="@+id/img_mais_opcoes"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:paddingEnd="@dimen/PaddingIconesContador"
+            android:paddingStart="@dimen/PaddingIconesContador"
+            android:src="@drawable/ic_dots_vert"
+            />
+    </LinearLayout>
+
+    <View
+        android:layout_below="@id/player_header"
+        android:layout_alignEnd="@id/player_header"
+        android:layout_alignStart="@id/player_header"
+        style="@style/SombraCardMedia"
+        />
+
+
+    <FrameLayout
+        android:id="@+id/tr_body_contador"
+        android:layout_width="match_parent"
+        app:layout_heightPercent="80%"
+        android:layout_below="@+id/player_header"
+        android:background="@color/cardCinza"
+        android:layout_marginStart="@dimen/MargemMinimaCard"
+        android:layout_marginEnd="@dimen/MargemMinimaCard"
+        android:layout_marginTop="2dp"
+        />
+    <View
+        android:layout_below="@id/tr_body_contador"
+        android:layout_alignEnd="@id/tr_body_contador"
+        android:layout_alignStart="@id/tr_body_contador"
+        style="@style/SombraCardMedia"
+        />
+
+    <ImageView
+        android:id="@+id/img_vida_add"
+        android:layout_width="match_parent"
+        app:layout_heightPercent="20%"
+        android:layout_alignTop="@id/tr_body_contador"
+        android:layout_marginStart="@dimen/MargemMinimaCard"
+        android:layout_marginEnd="@dimen/MargemMinimaCard"
+        android:src="@drawable/ic_add_up"
+        />
+    <TableRow
+        android:id="@+id/body_counter"
+        android:layout_width="match_parent"
+        app:layout_heightPercent="35%"
+        android:layout_below="@id/img_vida_add"
+        android:layout_marginStart="@dimen/MargemMinimaCard"
+        android:layout_marginEnd="@dimen/MargemMinimaCard"
+        >
+
+        <com.renanrossi.mtgcounter.VerticalViewPager
+            android:id="@+id/pager_contador"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:clipChildren="false"
+            android:paddingTop="28dp"
+            android:paddingBottom="28dp"
+            android:gravity="center"
+            />
+        <TextView
+            android:id="@+id/txt_contador_vida"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="2"
+            android:textSize="90dp"
+            android:includeFontPadding="false"
+            android:textColor="@color/branco"
+            android:textAlignment="gravity"
+            android:gravity="center"
+            android:text="20"
+            />
+        <ListView
+            android:id="@+id/lv_contador_lista_dano"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            >
+
+        </ListView>
+
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        app:layout_heightPercent="35%"
+        android:layout_below="@id/img_vida_add"
+        android:layout_marginStart="@dimen/MargemMinimaCard"
+        android:layout_marginEnd="@dimen/MargemMinimaCard"
+        android:background="@drawable/bg_black_shadow_from_bottom_and_top"
+        >
+        <View
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="3"/>
+    </TableRow>
+
+
+
+    <ImageView
+        android:id="@+id/img_vida_sub"
+        android:layout_width="match_parent"
+        app:layout_heightPercent="20%"
+        android:layout_below="@+id/body_counter"
+        android:layout_marginStart="@dimen/MargemMinimaCard"
+        android:layout_marginEnd="@dimen/MargemMinimaCard"
+        android:src="@drawable/ic_less_down"
+        />
+
+
+    <LinearLayout
+        android:id="@+id/btn_passar_turno"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:orientation="vertical"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="@dimen/MargemMinimaCard"
+        android:padding="15dp"
+        android:background="@drawable/bg_round_menu_btn"
+        >
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_turn_mini"
+            />
+        <Chronometer
+            android:id="@+id/crono_frag_contador"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            style="@style/MtgcTextView2"
+            android:text="10"
+            />
+
+    </LinearLayout>
+
+
+
+</android.support.percent.PercentRelativeLayout>

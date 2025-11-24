@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+
+    <LinearLayout
+        android:id="@+id/ll_card_intro"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/AlturaIntroCard"
+        style="@style/CardAzul"
+        android:layout_centerInParent="true"
+        android:padding="@dimen/MargemIntroCard"
+        android:orientation="vertical"
+        >
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/MtgcTextView5centered"
+            android:layout_marginBottom="@dimen/MargemIntroCard"
+            android:text="@string/IntroPartidaTitulo"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/MtgcTextView1centeredBranco"
+            android:textAlignment="center"
+            android:textStyle="italic"
+            android:text="@string/IntroPartida"
+            />
+    </LinearLayout>
+
+
+</RelativeLayout>

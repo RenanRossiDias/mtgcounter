@@ -1,0 +1,38 @@
+<resources>
+    <dimen name="LarguraCartaTelaTeste">90dp</dimen>
+    <dimen name="AlturaCartaTelaTeste">124dp</dimen>
+    <dimen name="AlturaFragContador">275dp</dimen>
+    <dimen name="AlturaFragContadorHorizontal">300dp</dimen>
+    <dimen name="AlturaActivityBar">30dp</dimen>
+    <dimen name="AlturaSombraActivityBar">15dp</dimen>
+    <dimen name="PaddingIconesActivityBar">10dp</dimen>
+    <dimen name="MargemIconeActivityBar">10dp</dimen>
+    <dimen name="PaddingIconesTypesBar">16dp</dimen>
+    <dimen name="PaddingIconesContador">25dp</dimen>
+    <dimen name="QuadradoBarraIndicadoresNeutro">10dp</dimen>
+    <dimen name="QuadradoBarraIndicadoresSelecionado">10dp</dimen>
+    <dimen name="MargemBarraIndicadores">2.5dp</dimen>
+    <dimen name="MargemFragDeckCores">3dp</dimen>
+    <dimen name="MargemMinimaCard">4dp</dimen>
+    <dimen name="MargemMinimaCardMetade">2dp</dimen>
+    <dimen name="FontePequena">10dp</dimen>
+    <dimen name="SizeIconesContador">30dp</dimen>
+    <dimen name="QuadradoIconeActivityBar">40dp</dimen>
+    <dimen name="PaddingMinimo">2dp</dimen>
+    <dimen name="PaddingIconesTelaContador">4dp</dimen>
+    <dimen name="AlturaCardPartida">70dp</dimen>
+    <dimen name="FonteActivityBar">14dp</dimen>
+    <dimen name="QuadradoIconePrincipalActivityBar">60dp</dimen>
+    <dimen name="DistanciaTopActivityBar">140dp</dimen>
+    <dimen name="DistanciaBotActivityBar">80dp</dimen>
+    <dimen name="MargemAlturaCard">12dp</dimen>
+    <dimen name="MargemLateralCard">20dp</dimen>
+    <dimen name="MargemLateralCardDupla">40dp</dimen>
+
+    <dimen name="AlturaIntroMTGCIcone">115dp</dimen>
+    <dimen name="MargemIntroCard">50dp</dimen>
+    <dimen name="AlturaIntroCard">330dp</dimen>
+
+
+
+</resources>

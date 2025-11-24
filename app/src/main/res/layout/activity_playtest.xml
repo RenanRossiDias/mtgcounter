@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@+id/rl_root_tela_playtest"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/preto"
+    >
+
+<HorizontalScrollView
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    >
+
+    <RelativeLayout
+        android:id="@+id/rl_playtest_field"
+        android:layout_width="800dp"
+        android:layout_height="match_parent"
+        >
+    </RelativeLayout>
+</HorizontalScrollView>
+
+
+
+
+
+    <RelativeLayout
+        android:id="@+id/rl_deck_info_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignBottom="@+id/rv_playtest_mini_cards"
+        android:layout_marginBottom="60dp"
+        android:layout_marginEnd="8dp"
+        >
+
+        <ImageView
+            android:id="@+id/btn_passar_turno"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/ic_bg_submenu_preto"
+            android:layout_marginBottom="30dp"
+            android:padding="10dp"
+            android:src="@drawable/ic_turn_mini"
+            android:layout_alignEnd="@+id/img_cardback"
+            />
+
+        <ImageView
+            android:id="@+id/btn_deck_mais_opcoes"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/ic_bg_submenu_preto"
+            android:textAlignment="gravity"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="25dp"
+            android:padding="10dp"
+            android:layout_marginBottom="10dp"
+            android:src="@drawable/ic_dots_vert_branco"
+            />
+
+
+        <ImageView
+            android:id="@+id/img_cardback"
+            android:layout_width="@dimen/LarguraCartaTelaTeste"
+            android:layout_height="@dimen/AlturaCartaTelaTeste"
+            android:layout_below="@id/btn_deck_mais_opcoes"
+            android:background="@color/sombraEscura"
+            android:src="@drawable/ic_cardback"
+            />
+
+        <TextView
+            android:id="@+id/txt_deck_qtd"
+            android:layout_alignTop="@id/img_cardback"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:background="@drawable/ic_bg_canto_preto"
+            android:gravity="start"
+            android:textAlignment="gravity"
+            android:padding="10dp"
+            style="@style/MtgcTextView6"
+            />
+
+
+    </RelativeLayout>
+
+    <android.support.v7.widget.RecyclerView
+        android:id="@+id/rv_playtest_mini_cards_deck"
+        android:layout_width="@dimen/LarguraCartaTelaTeste"
+        android:layout_height="@dimen/AlturaCartaTelaTeste"
+        android:overScrollMode="ifContentScrolls"
+        android:layout_alignBottom="@id/rl_deck_info_container"
+        android:layout_marginEnd="8dp"
+        android:padding="0dp"
+        android:duplicateParentState="true"
+        android:layout_alignParentEnd="true" />
+
+    <android.support.v7.widget.RecyclerView
+        android:id="@+id/rv_playtest_mini_cards"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/AlturaCartaTelaTeste"
+        android:layout_alignParentBottom="true"
+        style="@style/CardCinza"
+        android:layout_marginBottom="@dimen/MargemLateralCard"
+        />
+
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_above="@id/rv_playtest_mini_cards"
+        android:background="@drawable/bg_black_shadow_from_bottom"
+        android:layout_alignEnd="@id/rv_playtest_mini_cards"
+        android:layout_alignStart="@id/rv_playtest_mini_cards"
+        android:layout_marginStart="@dimen/PaddingMinimo"
+        android:layout_marginEnd="@dimen/PaddingMinimo"
+
+        />
+
+
+    <View
+        android:id="@+id/view_shadow_more_cards_end"
+        android:layout_width="40dp"
+        android:layout_height="@dimen/AlturaCartaTelaTeste"
+        android:background="@drawable/bg_shadow_from_right"
+        android:layout_alignTop="@id/rv_playtest_mini_cards"
+        android:layout_alignEnd="@id/rv_playtest_mini_cards"
+        />
+
+    <View
+        android:id="@+id/view_shadow_more_cards_start"
+        android:layout_width="40dp"
+        android:layout_height="@dimen/AlturaCartaTelaTeste"
+        android:background="@drawable/bg_shadow_from_left"
+        android:layout_alignTop="@id/rv_playtest_mini_cards"
+        android:layout_alignStart="@id/rv_playtest_mini_cards"
+        />
+
+    <TextView
+        android:id="@+id/txt_hand_qtd"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_alignTop="@id/rv_playtest_mini_cards"
+        android:layout_alignStart="@id/rv_playtest_mini_cards"
+        android:background="@drawable/ic_bg_canto_preto"
+        android:gravity="start"
+        android:textAlignment="gravity"
+        android:padding="10dp"
+        style="@style/MtgcTextView6"
+        />
+
+
+    <TableRow
+        android:id="@+id/tr_playtestinfo"
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:layout_above="@id/rv_playtest_mini_cards"
+        android:layout_marginStart="@dimen/MargemLateralCard"
+        android:layout_marginEnd="@dimen/MargemLateralCard"
+
+        >
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_relogio_cinza"
+            />
+        <Chronometer
+            android:id="@+id/crono_playtest_tempo"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:format="%s"
+            style="@style/MtgcTextView1"
+            />
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_tempoturno_mini"
+            />
+        <Chronometer
+            android:id="@+id/crono_playtest_tempo_turno"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:format="%s"
+            style="@style/MtgcTextView1"
+            />
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_turn_mini"
+            />
+        <TextView
+            android:id="@+id/txt_turnos"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            style="@style/MtgcTextView1"
+            />
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_vida_cinza"
+            />
+        <TextView
+            android:id="@+id/txt_vida"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            style="@style/MtgcTextView1"
+            />
+
+    </TableRow>
+
+
+    <TextView
+        android:id="@+id/txt_field_qtd"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:background="@drawable/ic_bg_canto_preto"
+        android:gravity="start"
+        android:textAlignment="gravity"
+        android:padding="10dp"
+        style="@style/MtgcTextView6"
+        />
+
+
+    <FrameLayout
+        android:id="@+id/frag_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/sombraEscura"
+        android:visibility="gone"
+        />
+
+</RelativeLayout>

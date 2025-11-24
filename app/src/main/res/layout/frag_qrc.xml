@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+
+
+        <LinearLayout
+            android:id="@+id/ll_card_qrc"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+           style="@style/CardBranco"
+            android:layout_marginBottom="@dimen/MargemLateralCard"
+            >
+
+            <FrameLayout
+                android:id="@+id/fl_cabecalho"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:background="@color/azulLeveTransparente"
+                android:padding="@dimen/PaddingIconesActivityBar"
+
+                >
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/ic_mtgc"
+                    />
+
+                <TextView
+                    android:id="@+id/txt_nome_deck"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+
+                    style="@style/MtgcTextView5"
+                    android:textStyle="bold"
+                    />
+
+                <TextView
+                    android:id="@+id/txt_data"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal|bottom"
+
+                    style="@style/MtgcTextView1branco"
+
+                    />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:layout_gravity="center_vertical|end"
+                    >
+
+                    <TextView
+                        android:id="@+id/txt_versus"
+                        android:layout_width="wrap_content"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        style="@style/MtgcTextView1branco"
+
+                        />
+                    <TextView
+                        android:id="@+id/txt_turnos"
+                        android:layout_width="wrap_content"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        style="@style/MtgcTextView1branco"
+
+                        />
+                    <TextView
+                        android:id="@+id/txt_tempo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        style="@style/MtgcTextView1branco"
+
+                        />
+                </LinearLayout>
+            </FrameLayout>
+
+
+
+            <ImageView
+                android:id="@+id/img_resultado"
+                android:layout_width="match_parent"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_flag_haste_verde"
+                />
+
+            <TextView
+                android:id="@+id/txt_resultado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                style="@style/MtgcTextView10"
+                android:textStyle="bold"
+                android:paddingBottom="@dimen/PaddingIconesActivityBar"
+                />
+
+            <FrameLayout
+                android:id="@+id/fl_qrcontainer"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:visibility="invisible"
+                >
+                <ImageView
+                    android:id="@+id/img_qrc"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_mtgc_qr_logo"
+                    />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/txt_matchid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+
+                style="@style/MtgcTextView1centeredPreto"
+                android:padding="@dimen/PaddingIconesActivityBar"
+                />
+            <TextView
+                android:id="@+id/txt_assinado_digitalmente"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/MtgcTextView1centered"
+
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/MtgcTextView1centered"
+                android:text="@string/QRCRegistroRodape"
+                android:paddingBottom="@dimen/PaddingIconesActivityBar"
+                />
+        </LinearLayout>
+
+        <View
+            android:layout_alignParentBottom="true"
+            android:layout_marginStart="@dimen/MargemLateralCard"
+            android:layout_marginEnd="@dimen/MargemLateralCard"
+            style="@style/SombraCardAlta"
+            />
+
+</RelativeLayout>

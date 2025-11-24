@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/fundo"
+    >
+
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/AlturaActivityBar"
+        android:background="@drawable/bg_black_shadow_from_top"
+        >
+
+    </TableRow>
+
+
+    <ImageView
+        android:layout_width="@dimen/QuadradoIconeActivityBar"
+        android:layout_height="@dimen/QuadradoIconeActivityBar"
+        android:layout_alignParentStart="true"
+        android:layout_marginTop="@dimen/MargemIconeActivityBar"
+        android:layout_marginStart="20dp"
+        android:src="@drawable/ic_mtgc"
+        />
+
+
+    <ImageView
+        android:id="@+id/btn_config"
+        style="@style/ActySubBtn"
+        android:src="@drawable/ic_dots_vert_azul" />
+
+    <com.nirhart.parallaxscroll.views.ParallaxScrollView
+        android:id="@+id/scroll_main_menu"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true">
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            >
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="1000dp"
+                android:src="@drawable/mtgcbg1"
+                android:scaleType="centerCrop"
+                android:alpha="0.2"
+                />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingTop="@dimen/DistanciaTopActivityBar">
+
+                <FrameLayout
+                    android:id="@+id/btn_main_contador"
+                    style="@style/MainMenuCard"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="30dp"
+                        android:src="@drawable/ic_main_coracao" />
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:text="@string/MainMenuContadorDeVida"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco"
+                        android:textSize="16dp" />
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="5dp"
+                        android:layout_gravity="bottom"
+                        android:background="@drawable/bg_black_shadow_from_bottom"
+                        />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/btn_main_wishlist"
+                    style="@style/MainMenuCard"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="30dp"
+                        android:src="@drawable/ic_main_presente" />
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:text="@string/MainMenuListaDeDesejos"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco"
+                        android:textSize="16dp" />
+                </FrameLayout>
+                <FrameLayout
+                    android:id="@+id/btn_main_edit_decks"
+                    style="@style/MainMenuCard"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="30dp"
+                        android:src="@drawable/ic_main_cards" />
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:text="@string/MainMenuGerenciadorDeDecks"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco"
+                        android:textSize="16dp" />
+                </FrameLayout>
+
+
+               <FrameLayout
+                    android:id="@+id/btn_main_partidas"
+                    style="@style/MainMenuCard"
+                    >
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="30dp"
+                        android:src="@drawable/ic_lista" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:text="@string/MainMenuPartidas"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco"
+                        android:textSize="16dp" />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/btn_main_search_cards"
+                    style="@style/MainMenuCard"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="30dp"
+                        android:src="@drawable/ic_main_lupa" />
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:text="@string/MainMenuInvestigadorDeCards"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco"
+                        android:textSize="16dp" />
+                </FrameLayout>
+
+                <FrameLayout
+                    android:id="@+id/btn_main_config"
+                    style="@style/MainMenuCard"
+                    android:visibility="gone"
+                    >
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="30dp"
+                        android:src="@drawable/ic_settings" />
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:text="@string/MainMenuConfiguracoes"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco"
+                        android:textSize="16dp" />
+                </FrameLayout>
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+    </com.nirhart.parallaxscroll.views.ParallaxScrollView>
+
+</RelativeLayout>

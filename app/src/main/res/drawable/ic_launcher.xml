@@ -1,0 +1,13 @@
+<vector android:height="30dp" android:viewportHeight="8519.0"
+    android:viewportWidth="8519.0" android:width="30dp" xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#9EBF6B" android:pathData="M6389,6389l0,-2130l2130,0l-0,2130z"/>
+    <path android:fillColor="#5DA3C5" android:pathData="M4260,2130l0,-2130l2130,0l-0,2130z"/>
+    <path android:fillColor="#D4675B" android:pathData="M2130,8519l0,-2130l2130,0l-0,2130z"/>
+    <path android:fillColor="#373435" android:pathData="M0,4259l0,-2130l2130,0l-0,2130z"/>
+    <path android:fillAlpha="0.800000" android:fillColor="#373435" android:pathData="M0,4259l4260,0l0,4260l-4260,0z"/>
+    <path android:fillAlpha="0.800000" android:fillColor="#2093BB" android:pathData="M0,0l4260,0l0,4259l-4260,0z"/>
+    <path android:fillAlpha="0.800000" android:fillColor="#CC4344" android:pathData="M4260,4259l4259,0l0,4260l-4259,0z"/>
+    <path android:fillAlpha="0.800000" android:fillColor="#88B44F" android:pathData="M4260,0l4259,0l0,4259l-4259,0z"/>
+    <path android:fillAlpha="0.501961" android:fillColor="#FEFEFE" android:pathData="M2130,2130l4259,0l0,4259l-4259,0z"/>
+    <path android:fillColor="#FEFEFE" android:pathData="M208,5606l0,-2671 810,0 479,1822 473,-1822 332,0 480,0 1985,0 0,451c-256,260 -370,470 -370,853 0,318 70,556 211,714 141,159 325,238 553,238 113,0 226,-22 339,-67 114,-44 211,-98 292,-162l0,-339 -616,0 0,-451 809,0c19,-388 133,-694 342,-918 229,-246 532,-369 906,-369 327,0 593,97 797,290 122,114 213,279 274,493l-534,127c-32,-138 -98,-247 -198,-328 -101,-80 -223,-120 -366,-120 -198,0 -359,71 -483,213 -124,142 -185,372 -185,690 0,337 61,578 182,721 122,144 280,215 474,215 144,0 267,-45 371,-137 103,-91 178,-234 223,-430l522,160c-80,294 -214,512 -400,655 -187,142 -423,214 -710,214 -355,0 -647,-121 -876,-364 -6,-7 -12,-13 -19,-20 -111,99 -265,186 -461,263 -214,83 -431,125 -651,125 -279,0 -522,-58 -730,-176 -207,-118 -363,-286 -468,-504 -104,-218 -157,-456 -157,-713 0,-279 58,-526 175,-743 24,-45 50,-89 79,-132l-460,0 0,2220 -541,0 0,-2220 -311,0 0,2220 -500,0 -2,-2103 -527,2103 -520,0 -524,-2103 -2,2103 -500,0z"/>
+</vector>

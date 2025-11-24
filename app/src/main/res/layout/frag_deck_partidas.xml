@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clickable="false"
+    >
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:orientation="horizontal"
+        android:background="@color/azulEscuro"
+        android:layout_marginBottom="6dp"
+        >
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="2"
+            android:paddingStart="16dp"
+            android:textColor="@color/branco"
+            android:textAlignment="gravity"
+            android:gravity="center_vertical"
+            android:textSize="14dp"
+            android:text="@string/PartidasTitulo"
+            />
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:orientation="horizontal"
+        android:background="@color/azulEscuroTransparente"
+        >
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+
+            android:padding="8dp"
+            android:textColor="@color/branco"
+            android:textAlignment="gravity"
+            android:gravity="center"
+            android:text="@string/Numero"
+            />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="2"
+            android:padding="8dp"
+            android:textColor="@color/branco"
+            android:textAlignment="gravity"
+            android:gravity="center"
+            android:text="@string/Data"
+            />
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="2"
+            android:padding="8dp"
+            android:textColor="@color/branco"
+            android:textAlignment="gravity"
+            android:gravity="center"
+            android:text="@string/Adversário"
+            />
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:padding="8dp"
+            android:textColor="@color/branco"
+            android:textAlignment="gravity"
+            android:gravity="center"
+            android:src="@drawable/ic_turn_mini"
+            />
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:padding="8dp"
+            android:textColor="@color/branco"
+            android:textAlignment="gravity"
+            android:gravity="center"
+            android:src="@drawable/ic_flag_haste_cinza"
+            />
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:src="@drawable/ic_share"
+            android:padding="8dp"
+
+            />
+
+
+    </TableRow>
+
+    <ListView
+        android:id="@+id/list_partidas"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@color/sombraEscura"
+        android:clipToPadding="false"
+        android:divider="@color/transparente"
+        android:paddingTop="2dp"
+        android:dividerHeight="2dp"
+        android:layout_weight="8.5"
+
+        android:scrollbarSize="6dp"
+        android:scrollbarThumbVertical="@drawable/scrollbar"
+        android:scrollbarFadeDuration="400"
+        >
+
+
+
+    </ListView>
+
+</LinearLayout>

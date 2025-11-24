@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+
+    <HorizontalScrollView
+        android:id="@+id/hsv_img_intro"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/img_intro"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:src="@drawable/img_intro_bg_1"
+                />
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/sombraEscura"
+                />
+        </FrameLayout>
+
+
+    </HorizontalScrollView>
+
+    <android.support.v4.view.ViewPager
+        android:id="@+id/vp_intro"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        />
+
+    <com.renanrossi.mtgcounter.CubicDotItemViewer
+        android:id="@+id/item_indicadores"
+        style="@style/IndicadorCubicoBottom"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="180dp"
+        />
+
+    <ImageView
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:src="@drawable/ic_mtgc"
+       android:layout_marginTop="95dp"
+        android:layout_centerHorizontal="true"
+        />
+
+</RelativeLayout>

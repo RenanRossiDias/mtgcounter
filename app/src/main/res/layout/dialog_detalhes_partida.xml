@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    android:animateLayoutChanges="true"
+    android:background="@color/azulEscuro"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginBottom="10dp">
+
+        <TableRow
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="4">
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:padding="3dp"
+                android:src="@drawable/ic_edit_deck_contador" />
+
+            <TextView
+                android:id="@+id/txt_deck_name"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="3"
+                android:gravity="center_vertical"
+                android:text="Gw Auras"
+                android:textAlignment="gravity"
+                android:textColor="@color/branco"
+                android:textSize="14dp"
+                android:textStyle="bold" />
+
+        </TableRow>
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:padding="6dp"
+            android:src="@drawable/ic_versus"
+            />
+
+        <TableRow
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="4"
+
+            >
+
+            <TextView
+                android:id="@+id/txt_enemy_deck_name"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="3"
+                android:gravity="center|end"
+                android:textAlignment="gravity"
+                android:textColor="@color/branco"
+                android:textSize="14dp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:padding="3dp"
+                android:src="@drawable/ic_edit_deck_contador" />
+        </TableRow>
+    </TableRow>
+
+
+    <TextView
+        android:id="@+id/txt_data_hora"
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:layout_gravity="start"
+        android:layout_weight="1"
+        android:gravity="center_horizontal"
+        android:textAlignment="gravity"
+        android:textColor="@color/branco"
+        android:textSize="13dp" />
+
+    <TextView
+        android:id="@+id/txt_formato"
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:layout_gravity="start"
+        android:layout_marginBottom="10dp"
+        android:layout_weight="1"
+        android:gravity="center_horizontal"
+        android:textAlignment="gravity"
+        android:textColor="@color/branco"
+        android:textSize="13dp" />
+
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:src="@drawable/ic_turn_mini" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="30dp"
+            android:layout_weight="7"
+            android:gravity="center_vertical"
+            android:paddingStart="6dp"
+            android:text="@string/PartidaRodadas"
+            android:textAlignment="gravity"
+            android:textColor="@color/branco"
+            android:textSize="11dp" />
+
+        <TextView
+            android:id="@+id/txt_rodadas"
+            android:layout_width="0dp"
+            android:layout_height="30dp"
+            android:layout_weight="5"
+            android:gravity="center"
+            android:text="6"
+            android:textAlignment="gravity"
+            android:textColor="@color/branco"
+            android:textSize="11dp" />
+
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+
+            android:src="@drawable/ic_tempoturno_mini" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="30dp"
+            android:layout_weight="7"
+            android:gravity="center_vertical"
+            android:paddingStart="6dp"
+            android:text="@string/PartidaMediaTempoPorTurno"
+            android:textAlignment="gravity"
+            android:textColor="@color/branco"
+            android:textSize="11dp" />
+
+        <TextView
+            android:id="@+id/txt_media_tempo_turno"
+            android:layout_width="0dp"
+            android:layout_height="30dp"
+            android:layout_weight="5"
+            android:gravity="center"
+            android:text="30s"
+            android:textAlignment="gravity"
+            android:textColor="@color/branco"
+            android:textSize="11dp" />
+
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:src="@drawable/ic_flag_haste_cinza" />
+
+        <TextView
+            android:id="@+id/txt_vitoria_derrota_por"
+            android:layout_width="0dp"
+            android:layout_height="30dp"
+            android:layout_weight="7"
+            android:gravity="center_vertical"
+            android:paddingStart="6dp"
+            android:textAlignment="gravity"
+            android:textColor="@color/branco"
+            android:textSize="11dp" />
+
+        <TextView
+            android:id="@+id/txt_vitoria_derrota"
+            android:layout_width="0dp"
+            android:layout_height="30dp"
+            android:layout_weight="5"
+            android:gravity="center"
+            android:textAlignment="gravity"
+            android:textColor="@color/branco"
+            android:textSize="11dp" />
+
+    </TableRow>
+
+
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        >
+
+
+        <Button
+            android:id="@+id/alert_btn_cancelar"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginRight="3dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_btn_cinza_to_azul"
+            android:gravity="center"
+            android:drawableLeft="@drawable/ic_voltar"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:text="@string/Cancelar"
+            android:textAlignment="gravity"
+            android:textAllCaps="true"
+            android:textColor="@color/branco"
+            android:textSize="12dp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/alert_btn_share"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginStart="3dp"
+            android:background="@color/cinzaEscuro"
+            android:padding="15dp"
+            android:src="@drawable/ic_share" />
+
+
+    </TableRow>
+
+</LinearLayout>

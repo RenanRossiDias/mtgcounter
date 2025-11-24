@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    >
+
+    <!--710dp -->
+
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/CardCinza"
+        >
+        <TextView
+            android:id="@+id/txt_header_estats"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            style="@style/MtgcTextView2branco"
+            android:text="@string/EstatisticasTitulo"
+            />
+    </TableRow>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="vertical"
+        android:layout_marginTop="@dimen/MargemMinimaCard"
+        style="@style/CardCinza"
+        >
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="7">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="3"
+                style="@style/MtgcTextView1"
+                android:padding="@dimen/PaddingIconesContador"
+                android:text="@string/ÍndiceDeVitoria"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/texto_indice_vitoria"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                style="@style/MtgcTextViewIndicador"
+                android:text="@string/NullNumber"
+                />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="3"
+                style="@style/MtgcTextView1"
+                android:padding="@dimen/PaddingIconesContador"
+                android:text="@string/PartidasGanhasEJogadas"
+ />
+            <TextView
+                android:id="@+id/texto_pg_pj"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                style="@style/MtgcTextViewIndicador"
+                android:text="@string/NullNumber"
+                />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="3"
+                style="@style/MtgcTextView1"
+                android:padding="@dimen/PaddingIconesContador"
+                android:text="@string/PartidasEmpatadas"
+   />
+
+            <TextView
+                android:id="@+id/texto_empate"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                style="@style/MtgcTextViewIndicador"
+                android:text="@string/NullNumber"
+ />
+        </TableRow>
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/CardCinza"
+        android:layout_marginTop="@dimen/MargemMinimaCard"
+        android:orientation="vertical">
+
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="3"
+                    style="@style/MtgcTextView1"
+                    android:padding="@dimen/PaddingIconesContador"
+                    android:text="@string/VitóriasComboConcede"
+      />
+
+                <TextView
+                    android:id="@+id/texto_vit_cc"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    style="@style/MtgcTextViewIndicador"
+                    android:text="@string/NullNumber"
+ />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="3"
+                    style="@style/MtgcTextView1"
+                    android:padding="@dimen/PaddingIconesContador"
+                    android:text="@string/VitóriasVidaZerada"
+ />
+
+                <TextView
+                    android:id="@+id/texto_vit_dv"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    style="@style/MtgcTextViewIndicador"
+                    android:text="@string/NullNumber"
+ />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="3"
+                    style="@style/MtgcTextView1"
+                    android:padding="@dimen/PaddingIconesContador"
+                    android:text="@string/VitóriasVenenoMáximo"
+     />
+
+                <TextView
+                    android:id="@+id/texto_vit_vn"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    style="@style/MtgcTextViewIndicador"
+                    android:text="@string/NullNumber"
+ />
+            </TableRow>
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        style="@style/CardCinza"
+        android:layout_marginTop="@dimen/MargemMinimaCard"
+
+        >
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="3"
+                    style="@style/MtgcTextView1"
+                    android:padding="@dimen/PaddingIconesContador"
+                    android:text="@string/MédiaDeTurnos"
+       />
+
+                <TextView
+                    android:id="@+id/texto_media_turnos"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    style="@style/MtgcTextViewIndicador"
+                    android:text="@string/NullNumber"
+ />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="3"
+                    style="@style/MtgcTextView1"
+                    android:padding="@dimen/PaddingIconesContador"
+                    android:text="@string/MédiaDeTempoTurno"
+   />
+
+                <TextView
+                    android:id="@+id/texto_media_tempo_turno"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    style="@style/MtgcTextViewIndicador"
+                    android:text="@string/NullNumber"
+/>
+            </TableRow>
+
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="3"
+                    style="@style/MtgcTextView1"
+                    android:padding="@dimen/PaddingIconesContador"
+                    android:text="@string/MédiaDeTempoDePartida"
+  />
+
+                <TextView
+                    android:id="@+id/texto_media_tempo_partida"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    style="@style/MtgcTextViewIndicador"
+                    android:text="@string/NullNumber"
+ />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="3"
+                    style="@style/MtgcTextView1"
+                    android:padding="@dimen/PaddingIconesContador"
+                    android:text="@string/TurnoDaVitoria"
+ />
+
+                <TextView
+                    android:id="@+id/texto_turno_vitoria"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    style="@style/MtgcTextViewIndicador"
+                    android:text="@string/NullNumber"
+ />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="3"
+                    style="@style/MtgcTextView1"
+                    android:padding="@dimen/PaddingIconesContador"
+                    android:text="@string/TurnoDaDerrota"
+  />
+
+                <TextView
+                    android:id="@+id/texto_turno_derrota"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    style="@style/MtgcTextViewIndicador"
+                    android:text="@string/NullNumber"
+ />
+            </TableRow>
+
+
+
+    </LinearLayout>
+
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/CardCinza"
+        android:layout_marginTop="@dimen/MargemLateralCard"
+        >
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            style="@style/MtgcTextView2"
+            android:text="@string/EstatísticasTabelaMédiaDanoTitulo"
+            />
+    </TableRow>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/MargemMinimaCard"
+        android:layout_marginBottom="@dimen/MargemLateralCard"
+        style="@style/CardCinza"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/tabl_dano_head"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+
+            <TableRow
+                android:layout_width="wrap_content"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                >
+
+                <ImageView
+                    android:layout_width="45dp"
+                    android:layout_height="match_parent"
+                    android:paddingEnd="12dp"
+                    android:paddingStart="12dp"
+                    android:src="@drawable/ic_turn_mini" />
+
+                <TextView
+                    android:id="@+id/tabl_dano_head_rodada_txt"
+                    android:layout_width="90dp"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:paddingLeft="15dp"
+                    android:paddingRight="15dp"
+                    android:text="@string/TabelaRodadasTurno"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/cinzaClaro"
+                    android:textSize="10dp"
+                    android:textStyle="bold"
+                    android:visibility="gone" />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="wrap_content"
+                android:layout_height="0dp"
+                android:layout_weight="1">
+
+
+                <ImageView
+                    android:layout_width="45dp"
+                    android:layout_height="match_parent"
+                    android:paddingEnd="12dp"
+                    android:paddingStart="12dp"
+                    android:src="@drawable/ic_swords" />
+
+                <TextView
+                    android:id="@+id/tabl_dano_dano_causado_txt"
+                    android:layout_width="90dp"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:paddingLeft="15dp"
+                    android:paddingRight="15dp"
+                    android:text="@string/TabelaRodadasDano"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/cinzaClaro"
+                    android:textSize="10dp"
+                    android:visibility="gone" />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="wrap_content"
+                android:layout_height="0dp"
+                android:layout_weight="1">
+
+
+                <ImageView
+                    android:layout_width="45dp"
+                    android:layout_height="match_parent"
+                    android:paddingEnd="12dp"
+                    android:paddingStart="12dp"
+                    android:src="@drawable/ic_poison_bottle" />
+
+                <TextView
+                    android:id="@+id/tabl_dano_veneno_causado_txt"
+                    android:layout_width="90dp"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:paddingLeft="15dp"
+                    android:paddingRight="15dp"
+                    android:text="@string/TabelaRodadasVeneno"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/cinzaClaro"
+                    android:textSize="10dp"
+                    android:visibility="gone" />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="wrap_content"
+                android:layout_height="0dp"
+                android:layout_weight="1">
+
+
+                <ImageView
+                    android:layout_width="45dp"
+                    android:layout_height="match_parent"
+                    android:paddingEnd="12dp"
+                    android:paddingStart="12dp"
+                    android:src="@drawable/ic_heal" />
+
+                <TextView
+                    android:id="@+id/tabl_dano_vida_ganha_txt"
+                    android:layout_width="90dp"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:paddingLeft="15dp"
+                    android:paddingRight="15dp"
+                    android:text="@string/TabelaRodadasVidaR"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/cinzaClaro"
+                    android:textSize="10dp"
+                    android:visibility="gone" />
+
+            </TableRow>
+
+            <TableRow
+                android:layout_width="wrap_content"
+                android:layout_height="0dp"
+                android:layout_weight="1">
+
+
+                <ImageView
+                    android:layout_width="45dp"
+                    android:layout_height="match_parent"
+                    android:paddingEnd="12dp"
+                    android:paddingStart="12dp"
+                    android:src="@drawable/ic_heart_hurt" />
+
+                <TextView
+                    android:id="@+id/tabl_dano_dano_obtido_txt"
+                    android:layout_width="90dp"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:paddingLeft="15dp"
+                    android:paddingRight="15dp"
+                    android:text="@string/TabelaRodadasVidaP"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/cinzaClaro"
+                    android:textSize="10dp"
+                    android:visibility="gone" />
+
+            </TableRow>
+
+        </LinearLayout>
+
+        <android.support.v7.widget.RecyclerView
+            android:id="@+id/rv"
+            android:layout_width="wrap_content"
+            android:layout_height="180dp"
+            android:layout_marginStart="2dp"
+            android:isScrollContainer="true"
+            android:scrollIndicators="bottom"
+            android:scrollbarFadeDuration="400"
+            android:scrollbarSize="6dp"
+            android:scrollbarThumbHorizontal="@drawable/scrollbar"
+            android:scrollbars="horizontal">
+
+        </android.support.v7.widget.RecyclerView>
+
+
+    </LinearLayout>
+
+</LinearLayout>

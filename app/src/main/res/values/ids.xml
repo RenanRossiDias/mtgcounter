@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="item_click_support" type="id" />
+    <item name="btn_wish_creatures" type="id" />
+    <item name="btn_wish_artifacts" type="id" />
+    <item name="btn_wish_enchantments" type="id" />
+    <item name="btn_wish_instants" type="id" />
+    <item name="btn_wish_sorceryes" type="id" />
+    <item name="btn_wish_planeswalkers" type="id" />
+    <item name="btn_wish_lands" type="id" />
+</resources>

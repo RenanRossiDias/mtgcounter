@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fundo"
+    >
+
+
+    <ImageView
+        style="@style/ImgBgIndicador"
+        />
+
+    <TextView
+        android:id="@+id/activity_header"
+        android:text="@string/QRCodeTitulo"
+        style="@style/MtgcActivityHeaderTextView"
+        />
+
+    <android.support.v4.view.ViewPager
+        android:id="@+id/pager_qrc"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/DistanciaTopActivityBar"
+        android:gravity="center"
+        >
+    </android.support.v4.view.ViewPager>
+
+
+    <TextView
+        android:id="@+id/txt_contador_total"
+        style="@style/MtgcTextViewIndicadorTotal"
+
+
+        />
+
+    <TextView
+        android:id="@+id/txt_contador_atual"
+        style="@style/MtgcTextViewIndicadorAtual"
+
+        />
+
+    <com.renanrossi.mtgcounter.CubicDotItemViewer
+        android:id="@+id/item_indicadores"
+        style="@style/IndicadorCubico"
+        />
+    <View
+        style="@style/IndicadorCubico"
+        android:background="@drawable/bg_shadow_from_left_and_right"
+        />
+
+    <View
+        android:layout_below="@id/activity_header"
+        style="@style/SombraCardAlta"
+        />
+
+    <ImageView
+        android:id="@+id/btn_add_deck"
+        android:layout_width="@dimen/QuadradoIconePrincipalActivityBar"
+        android:layout_height="@dimen/QuadradoIconePrincipalActivityBar"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="@dimen/MargemIconeActivityBar"
+        android:background="@drawable/bg_round_menu_btn"
+        android:padding="20dp"
+        android:src="@drawable/ic_share" />
+
+
+</RelativeLayout>

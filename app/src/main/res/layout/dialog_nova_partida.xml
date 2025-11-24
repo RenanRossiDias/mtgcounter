@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    >
+
+    <LinearLayout
+        style="@style/MtgcCardAlert"
+        >
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            >
+            <TextView
+                style="@style/MtgcTitleAlert"
+                android:text="@string/NovaPartida"
+                />
+        </TableRow>
+
+        <android.support.percent.PercentRelativeLayout
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            >
+
+            <LinearLayout
+                android:orientation="vertical"
+                app:layout_widthPercent="33%"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                >
+                <TableRow
+                    android:id="@+id/tr_vida_inicial_modern"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/PaddingIconesTelaContador"
+                    >
+
+                    <TextView
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        style="@style/MtgcTextView3"
+                        android:text="@string/VidaInicial20"
+                        />
+                    <ImageView
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/ic_avancar"
+                        android:scaleType="centerCrop"
+                        />
+
+                </TableRow>
+                <TableRow
+                    android:id="@+id/tr_vida_inicial_gigante"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/PaddingIconesTelaContador"
+                    >
+
+                    <TextView
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        style="@style/MtgcTextView3"
+                        android:text="@string/VidaInicial30"
+                        />
+                    <ImageView
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/ic_avancar"
+                        android:scaleType="centerCrop"
+                        />
+
+                </TableRow>
+                <TableRow
+                    android:id="@+id/tr_vida_inicial_commander"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/PaddingIconesTelaContador"
+                    >
+
+                    <TextView
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        style="@style/MtgcTextView3"
+                        android:text="@string/VidaInicial40"
+                        />
+                    <ImageView
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/ic_avancar"
+                        android:scaleType="centerCrop"
+                        />
+
+                </TableRow>
+
+            </LinearLayout>
+
+
+                <TextView
+                    app:layout_widthPercent="33%"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentTop="true"
+                    android:layout_centerHorizontal="true"
+                    style="@style/MtgcTextView3"
+                    android:text="@string/VidaInicial"
+                    />
+
+                <TextView
+                    android:id="@+id/txt_vida_inicial_total"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:layout_widthPercent="33%"
+                    android:layout_centerInParent="true"
+                    style="@style/MtgcTextView8"
+                    />
+
+
+
+
+            <LinearLayout
+                app:layout_widthPercent="33%"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:orientation="vertical"
+                >
+                <ImageView
+                    android:id="@+id/img_mais"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:src="@drawable/ic_add_up"
+                    />
+                <ImageView
+                    android:id="@+id/img_menos"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:src="@drawable/ic_less_down"
+                    />
+            </LinearLayout>
+
+        </android.support.percent.PercentRelativeLayout>
+
+
+
+        <CheckBox
+            android:id="@+id/check_resetar_infos"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:buttonTint="@color/cinzaClaro"
+            android:layout_marginTop="@dimen/PaddingIconesActivityBar"
+            style="@style/MtgcTextView2cve"
+            android:text="@string/AlertChkResetarNome"
+            >
+        </CheckBox>
+
+        <!--
+        <CheckBox
+            android:id="@+id/check_guardar_dados_deck"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:checked="true"
+            android:buttonTint="@color/cinzaClaro"
+            style="@style/MtgcTextView2cve"
+            android:text="@string/AlertChkSalvarDados"
+            >
+        </CheckBox>
+
+        <TextView
+            android:id="@+id/txt_titulo_deck_vencedor"
+            android:layout_width="match_parent"
+            android:layout_height="18dp"
+           style="@style/MtgcTextView2"
+            android:text="@string/AlertTxtInformeDeckVencedor"
+            >
+
+        </TextView>
+
+        <Spinner
+            android:id="@+id/spinner_deck_vencedor"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:popupBackground="@color/transparente"
+            android:background="@color/transparente"
+            >
+        </Spinner>
+-->
+
+    </LinearLayout>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/MargemMinimaCard"
+        android:layout_marginStart="@dimen/MargemLateralCard"
+        android:layout_marginEnd="@dimen/MargemLateralCard"
+        >
+
+        <ImageView
+            android:id="@+id/img_btn_voltar"
+            style="@style/BtnAlertVoltar"
+            />
+
+        <ImageView
+            android:id="@+id/img_btn_ok"
+            style="@style/BtnAlertOk"
+            />
+
+    </TableRow>
+
+
+</LinearLayout>

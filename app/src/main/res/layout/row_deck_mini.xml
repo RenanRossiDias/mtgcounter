@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="160dp"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    >
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/cardAzul"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="@dimen/MargemMinimaCard"
+        android:layout_marginStart="@dimen/MargemMinimaCardMetade"
+        android:layout_marginEnd="@dimen/MargemMinimaCardMetade"
+        android:padding="@dimen/PaddingIconesTelaContador"
+        >
+
+      <ImageView
+          android:layout_width="40dp"
+          android:layout_height="40dp"
+          android:src="@drawable/ic_main_cards"
+          android:layout_centerHorizontal="true"
+          />
+
+        <TextView
+            android:id="@+id/txt_nome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/MtgcTextView2branco"
+            android:textStyle="bold"
+
+            />
+        <TextView
+            android:id="@+id/txt_formato"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txt_nome"
+            style="@style/MtgcTextView2branco"
+            android:textStyle="italic"
+
+            />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txt_formato"
+            android:orientation="horizontal"
+            >
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:layout_marginTop="10dp"
+                android:layout_weight="1"
+                >
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/DeckMainBoard"
+                    style="@style/MtgcTextView1centered"
+                    />
+                <TextView
+                    android:id="@+id/txt_qtd_mainboard"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/MtgcTextView1centered"
+
+                    />
+                <ImageView
+                    android:id="@+id/img_add_main"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_add_up"
+                    />
+                <TextView
+                    android:id="@+id/txt_atual_main"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/MtgcTextView6centered"
+
+                    />
+                <ImageView
+                    android:id="@+id/img_rmv_main"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_less_down"
+                    />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:layout_weight="1"
+                android:layout_marginTop="10dp"
+                >
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/DeckSideboard"
+                    style="@style/MtgcTextView1centered"
+                    />
+                <TextView
+                    android:id="@+id/txt_qtd_sideboard"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/MtgcTextView1centered"
+
+                    />
+                <ImageView
+                    android:id="@+id/img_add_side"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_add_up"
+                    />
+                <TextView
+                    android:id="@+id/txt_atual_side"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/MtgcTextView6centered"
+
+                    />
+                <ImageView
+                    android:id="@+id/img_rmv_side"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_less_down"
+                    />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+
+
+    <ImageView
+        android:id="@+id/img_favorito"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@drawable/ic_star_whte"
+        android:layout_gravity="center_horizontal"
+        />
+
+
+</FrameLayout>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/preto"
+    >
+
+    <TableRow
+        android:id="@+id/activity_header"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/AlturaActivityBar"
+        android:background="@color/azulEscuro"
+        >
+        <Chronometer
+            android:id="@+id/crono_tela_contador_partida"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_weight="2"
+            style="@style/MtgcTextView2cvd"
+            />
+
+
+        <ImageView
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_relogio_partida"
+            android:padding="@dimen/PaddingIconesTelaContador"
+            />
+        <TextView
+            android:id="@+id/txt_qtd_turnos"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_weight="2"
+            style="@style/MtgcTextView2cvd"
+            />
+        <ImageView
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_turn_mini"
+            android:padding="@dimen/PaddingIconesTelaContador"
+            />
+        <View
+            android:layout_height="match_parent"
+            android:layout_width="40dp"
+
+            />
+        <ImageView
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_jogadores"
+            android:padding="@dimen/PaddingIconesTelaContador"
+            />
+        <TextView
+            android:id="@+id/txt_qtd_jogadores"
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_weight="2"
+            style="@style/MtgcTextView2cve"
+            />
+        <ImageView
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_relogio_cinza"
+            android:padding="@dimen/PaddingIconesTelaContador"
+            />
+        <TextClock
+            android:layout_height="match_parent"
+            android:layout_width="0dp"
+            android:layout_weight="2"
+            style="@style/MtgcTextView2cve"
+            />
+
+
+    </TableRow>
+
+
+
+    <HorizontalScrollView
+        android:id="@+id/h_scroll_contadores"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/activity_header"
+        >
+
+        <LinearLayout
+            android:id="@+id/frag_container"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:animateLayoutChanges="true"
+            android:paddingTop="10dp"
+            >
+
+
+        </LinearLayout>
+
+
+
+
+    </HorizontalScrollView>
+
+    <View
+        android:layout_below="@id/activity_header"
+        style="@style/SombraCardAlta"
+        />
+    <ImageView
+        android:id="@+id/img_mais_opcoes"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_round_menu_btn"
+        android:layout_centerHorizontal="true"
+        android:textAlignment="gravity"
+        android:padding="10dp"
+        android:src="@drawable/ic_dots_vert_azul"
+        />
+
+
+</RelativeLayout>

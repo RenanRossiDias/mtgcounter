@@ -1,0 +1,36 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+    <ImageView
+        style="@style/ImgBgIndicador"
+        />
+
+    <TextView
+        android:id="@+id/txt_contador_total"
+        style="@style/MtgcTextViewIndicadorTotal"
+        />
+
+    <TextView
+        android:id="@+id/txt_contador_atual"
+style="@style/MtgcTextViewIndicadorAtual"
+        />
+
+        <com.renanrossi.mtgcounter.CubicDotItemViewer
+            android:id="@+id/item_indicadores"
+            style="@style/IndicadorCubico"
+            />
+    <View
+        style="@style/IndicadorCubico"
+        android:background="@drawable/bg_shadow_from_left_and_right"
+        />
+
+
+    <android.support.v4.view.ViewPager
+        android:id="@+id/pager_detalhes_carta"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        />
+
+</RelativeLayout>

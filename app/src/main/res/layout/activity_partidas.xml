@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fundo"
+    >
+
+
+    <FrameLayout
+        android:id="@+id/frag_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        />
+
+
+    <TextView
+        android:id="@+id/activity_header"
+        android:text="@string/PartidasTitulo"
+        style="@style/MtgcActivityHeaderTextView"
+        />
+
+    <View
+        android:layout_below="@id/activity_header"
+        style="@style/SombraCardAlta"
+        />
+
+
+
+    <ImageView
+        android:id="@+id/btn_add"
+        android:layout_width="@dimen/QuadradoIconePrincipalActivityBar"
+        android:layout_height="@dimen/QuadradoIconePrincipalActivityBar"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="@dimen/MargemIconeActivityBar"
+        android:background="@drawable/bg_round_menu_btn"
+        android:padding="20dp"
+        android:src="@drawable/ic_add_azul" />
+
+
+
+    <LinearLayout
+        android:id="@+id/ll_teladecks_busca_deck"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_alignTop="@+id/btn_opcoes"
+        android:layout_marginStart="@dimen/MargemLateralCard"
+        android:layout_marginEnd="@dimen/MargemLateralCard"
+        android:visibility="invisible"
+        >
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/QuadradoIconeActivityBar"
+            android:background="@color/branco"
+            android:paddingEnd="@dimen/QuadradoIconeActivityBar"
+            >
+
+            <TextView
+                android:id="@+id/txt_multipla_selecao_qtd"
+                android:layout_width="@dimen/QuadradoIconeActivityBar"
+                android:layout_height="match_parent"
+                style="@style/MtgcTextView10"
+                android:text="20"
+                />
+
+            <ImageView
+                android:id="@+id/img_excluir"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="2"
+                android:padding="@dimen/PaddingIconesActivityBar"
+                android:src="@drawable/ic_lixeira"
+
+                />
+            <ImageView
+                android:id="@+id/img_compartilhar"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="2"
+                android:padding="@dimen/PaddingIconesActivityBar"
+                android:src="@drawable/ic_share"
+                />
+            </TableRow>
+
+        <View
+            style="@style/SombraCardMedia"
+            />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/btn_opcoes"
+        style="@style/ActySubBtnBottom"
+        android:src="@drawable/ic_dots_vert_azul"
+        />
+
+
+
+
+</RelativeLayout>

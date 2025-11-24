@@ -1,0 +1,27 @@
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fillAfter="true"
+    android:interpolator="@android:anim/linear_interpolator"
+    android:ordering="sequentially"
+    >
+
+    <translate
+        android:ordering="sequentially"
+        android:duration="1000"
+        android:fromYDelta="-10"
+        android:toYDelta="10"
+        android:repeatCount="infinite"
+        android:repeatMode="reverse"
+        android:fillAfter="true"
+        />
+
+    <alpha
+        android:ordering="sequentially"
+        android:duration="1000"
+        android:fromAlpha="1"
+        android:toAlpha="0.5"
+        android:repeatCount="infinite"
+        android:repeatMode="reverse"
+        android:fillAfter="true"
+        />
+
+</set>

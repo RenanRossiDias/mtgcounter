@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingTop="@dimen/DistanciaTopActivityBar"
+    android:paddingBottom="70dp"
+    android:paddingStart="10dp"
+    android:paddingEnd="10dp"
+    android:animateLayoutChanges="true">
+
+
+    <LinearLayout
+        android:id="@+id/ll_fragdeck_listadecks"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        >
+
+
+        <TableRow
+            android:id="@+id/tr_color_container"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1.25"
+            android:padding="@dimen/MargemFragDeckCores"
+            android:background="@color/azulEscuro">
+
+
+        </TableRow>
+
+        <LinearLayout
+            android:id="@+id/lay_deck_header"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="3.25"
+            android:padding="10dp"
+            android:background="@color/azulEscuro"
+            android:orientation="horizontal">
+
+
+
+
+            <ImageView
+                android:id="@+id/deck_favorito"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:padding="4dp"
+                android:src="@drawable/ic_hollow_star_cinza" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="4"
+                android:orientation="vertical"
+                android:layout_gravity="center"
+                >
+
+                <TextView
+                    android:id="@+id/deck_edit_row_nome"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="3"
+                    android:gravity="center_horizontal|bottom"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/branco"
+                    android:textSize="16dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/deck_edit_row_formato"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="2"
+                    android:gravity="center_horizontal"
+
+                    android:textAlignment="gravity"
+                    android:textColor="@color/cinzaClaro"
+                    android:textSize="12dp"
+                    android:textStyle="italic" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1" />
+
+        </LinearLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="8"
+            android:background="@color/cinzaEscuro"
+            android:padding="10dp"
+            >
+
+            <ImageView
+                android:id="@+id/img_thumb_deck"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_mtgc"
+                android:scaleType="fitCenter"
+                android:padding="0dp"
+                android:adjustViewBounds="false"
+                android:cropToPadding="false" />
+        </FrameLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="4"
+            android:background="@color/cinzaEscuro"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            >
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="5"
+                android:orientation="vertical"
+                >
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:padding="@dimen/MargemFragDeckCores"
+                    >
+
+                    <ImageView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:src="@drawable/ic_main_cards" />
+
+                    <TextView
+                        android:id="@+id/txt_decks_cards_qtd"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="4"
+                        android:gravity="center_vertical"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco50Transparente"
+                        android:textSize="16dp" />
+
+
+                </TableRow>
+
+
+               <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:padding="@dimen/MargemFragDeckCores"
+                    >
+
+                    <ImageView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:src="@drawable/ic_flag_haste_cinza"
+                        android:layout_gravity="bottom"
+                        />
+
+                    <TextView
+                        android:id="@+id/deck_edit_row_partidas"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="4"
+                        android:gravity="center_vertical"
+                        android:text="50%"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco50Transparente"
+                        android:textSize="16dp" />
+
+                </TableRow>
+
+            </LinearLayout>
+
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="3"
+                android:orientation="vertical"
+                android:padding="5dp"
+                >
+                <TextView
+                    android:id="@+id/txt_data_dia"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center|end"
+                    android:layout_gravity="top"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/branco50Transparente"
+                    android:textSize="14dp"
+                    />
+                <TextView
+                    android:id="@+id/txt_data_mes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center|end"
+                    android:layout_gravity="center"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/branco35Transparente"
+                    android:textSize="14dp"
+                    />
+                <TextView
+                    android:id="@+id/txt_data_ano"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:gravity="center|end"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/branco75Transparente"
+                    android:textSize="14dp"
+                    />
+
+            </FrameLayout>
+
+        </LinearLayout>
+
+
+
+        <View
+            style="@style/SombraCardMedia"
+            />
+
+    </LinearLayout>
+
+
+
+
+    <FrameLayout
+        android:id="@+id/lay_fragdeck_shadow"
+        android:layout_alignParentTop="true"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_trans_sombra_to_clear"
+        android:visibility="gone"
+        />
+
+</RelativeLayout>

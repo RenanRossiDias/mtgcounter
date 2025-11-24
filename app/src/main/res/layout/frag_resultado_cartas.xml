@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+
+    <com.renanrossi.mtgcounter.OverScrollListView
+        android:id="@+id/list_cards"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:divider="@color/transparente"
+        android:dividerHeight="@dimen/MargemMinimaCard"
+        android:paddingTop="@dimen/DistanciaTopActivityBar"
+        android:paddingBottom="@dimen/MargemLateralCard"
+        android:scrollbarSize="6dp"
+        android:scrollbarThumbVertical="@drawable/scrollbar"
+        android:scrollbarFadeDuration="-1"
+        >
+
+    </com.renanrossi.mtgcounter.OverScrollListView>
+
+    <ImageView
+        style="@style/ImgBgIndicador"
+        />
+
+    <TextView
+        android:id="@+id/txt_contador_total"
+        style="@style/MtgcTextViewIndicadorTotal"
+        />
+
+    <TextView
+        android:id="@+id/txt_contador_atual"
+        style="@style/MtgcTextViewIndicadorAtual"
+        />
+
+
+    <RelativeLayout
+        android:id="@+id/card_results_loading"
+        android:layout_height="match_parent"
+        android:layout_width="match_parent"
+        android:background="@color/sombraEscura"
+        android:orientation="vertical"
+        android:visibility="gone"
+        >
+
+
+        <ImageView
+            android:id="@+id/ic_loading"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/ic_mtgc"
+            android:layout_centerInParent="true"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/branco"
+            android:layout_marginTop="@dimen/MargemLateralCard"
+            android:textAlignment="center"
+            android:text="@string/InfoCarregando"
+            android:layout_below="@+id/ic_loading"
+            />
+
+    </RelativeLayout>
+
+
+
+</RelativeLayout>

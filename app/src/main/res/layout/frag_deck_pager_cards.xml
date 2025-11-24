@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="800dp"> <!--500dp original-->
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        >
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            >
+
+            <TextView
+                android:id="@+id/txt_header_estats"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@color/azulEscuro"
+                android:paddingStart="10dp"
+                android:textAlignment="gravity"
+                android:gravity="center"
+                android:text="@string/CartasDeckTitulo"
+                android:textColor="@color/branco"
+                android:textSize="12dp" />
+
+
+        </TableRow>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="230dp"
+            android:orientation="vertical"
+            android:paddingBottom="10dp"
+            android:background="@color/cinzaEscuro"
+            >
+
+
+            <android.support.v4.widget.NestedScrollView
+                android:layout_width="match_parent"
+                android:layout_height="190dp"
+                >
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="12dp"
+                    >
+
+                    <TextView
+                        android:id="@+id/tr_graph_deck_types_title"
+                        android:layout_width="match_parent"
+                        android:layout_height="30dp"
+                        android:paddingStart="8dp"
+                        android:textAlignment="gravity"
+                        android:gravity="center"
+                        android:text="@string/CartasDeckPorcentagemTipoTitulo"
+                        android:textColor="@color/cinzaClaro"
+                        android:textSize="12dp" />
+
+                    <TableRow
+                        android:id="@+id/tr_graph_deck_types"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_below="@id/tr_graph_deck_types_title"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:paddingTop="8dp"
+                        android:paddingBottom="8dp"
+                        >
+                        <TextView
+                            android:id="@+id/txt_qtd_creatures"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="0"
+                            android:background="@color/azul"
+                            android:textSize="9dp"
+                            android:textColor="@color/branco"
+                            android:textAlignment="gravity"
+                            android:gravity="center_vertical"
+                            android:paddingStart="18dp"
+                            />
+
+                        <TextView
+                            android:id="@+id/txt_qtd_artifacts"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="0"
+                            android:background="@color/poison"
+                            android:textSize="9dp"
+                            android:textColor="@color/branco"
+                            android:textAlignment="gravity"
+                            android:gravity="center_vertical"
+                            android:paddingStart="18dp"
+                            />
+
+                        <TextView
+                            android:id="@+id/txt_qtd_instants"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="0"
+                            android:background="@color/vermelho"
+                            android:textSize="9dp"
+                            android:textColor="@color/branco"
+                            android:textAlignment="gravity"
+                            android:gravity="center_vertical"
+                            android:paddingStart="18dp"
+                            />
+
+                        <TextView
+                            android:id="@+id/txt_qtd_sorcery"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="0"
+                            android:background="@color/vermelhoClaro"
+                            android:textSize="9dp"
+                            android:textColor="@color/branco"
+                            android:textAlignment="gravity"
+                            android:gravity="center_vertical"
+                            android:paddingStart="18dp"
+                            />
+
+                        <TextView
+                            android:id="@+id/txt_qtd_enchants"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="0"
+                            android:background="@color/amareloEscuro"
+                            android:textSize="9dp"
+                            android:textColor="@color/branco"
+                            android:textAlignment="gravity"
+                            android:gravity="center_vertical"
+                            android:paddingStart="18dp"
+
+                            />
+
+                        <TextView
+                            android:id="@+id/txt_qtd_lands"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="0"
+                            android:background="@color/roxo"
+                            android:textSize="9dp"
+                            android:textColor="@color/branco"
+                            android:textAlignment="gravity"
+                            android:gravity="center_vertical"
+                            android:paddingStart="18dp"
+
+                            />
+                        <TextView
+                            android:id="@+id/txt_qtd_planes"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="0"
+                            android:background="@color/preto"
+                            android:textSize="9dp"
+                            android:textColor="@color/branco"
+                            android:textAlignment="gravity"
+                            android:gravity="center_vertical"
+                            android:paddingStart="18dp"
+                            />
+
+                    </TableRow>
+
+                    <TableRow
+                        android:id="@+id/tr_graph_deck_types_icons"
+                        android:layout_width="match_parent"
+                        android:layout_height="25dp"
+                        android:layout_marginTop="7.5dp"
+                        android:layout_below="@id/tr_graph_deck_types_title"
+                        android:paddingEnd="20dp"
+                        >
+                        <ImageView
+                            android:id="@+id/txt_qtd_creatures_ic"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="0"
+                            android:src="@drawable/ic_creatures"
+                            android:scaleType="fitStart"
+                            />
+                        <ImageView
+                            android:id="@+id/txt_qtd_artifacts_ic"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="0"
+                            android:src="@drawable/ic_artifacts"
+                            android:scaleType="fitStart"
+                            />
+                        <ImageView
+                            android:id="@+id/txt_qtd_instants_ic"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="0"
+                            android:src="@drawable/ic_instant"
+                            android:scaleType="fitStart"
+                            />
+                        <ImageView
+                            android:id="@+id/txt_qtd_sorcery_ic"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="0"
+                            android:src="@drawable/ic_sorcery"
+                            android:scaleType="fitStart"
+                            />
+                        <ImageView
+                            android:id="@+id/txt_qtd_enchants_ic"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="0"
+                            android:src="@drawable/ic_enchantments"
+                            android:scaleType="fitStart"
+                            />
+                        <ImageView
+                            android:id="@+id/txt_qtd_lands_ic"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="0"
+                            android:src="@drawable/ic_lands"
+                            android:scaleType="fitStart"
+                            />
+
+                        <ImageView
+                            android:id="@+id/txt_qtd_planes_ic"
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="0"
+                            android:src="@drawable/ic_planeswalkers"
+                            android:scaleType="fitStart"
+                            />
+
+
+                    </TableRow>
+
+                    <TextView
+                        android:id="@+id/tr_graph_deck_cmc_title"
+                        android:layout_width="match_parent"
+                        android:layout_height="30dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_below="@id/tr_graph_deck_types"
+                        android:paddingStart="8dp"
+                        android:textAlignment="gravity"
+                        android:gravity="center"
+                        android:text="@string/CartasDeckPorcentagemCMCTitulo"
+                        android:textColor="@color/cinzaClaro"
+                        android:textSize="12dp" />
+
+                    <TableRow
+                        android:id="@+id/tr_graph_deck_costs"
+                        android:layout_width="match_parent"
+                        android:layout_height="32dp"
+                        android:layout_below="@id/tr_graph_deck_cmc_title"
+                        android:paddingStart="9dp"
+                        android:paddingEnd="9dp"
+                        android:paddingTop="8dp"
+                        />
+                    <TableRow
+                        android:id="@+id/tr_graph_deck_costs_icons"
+                        android:layout_width="match_parent"
+                        android:layout_height="32dp"
+                        android:layout_below="@id/tr_graph_deck_cmc_title"
+                        android:paddingStart="9dp"
+                        android:paddingEnd="9dp"
+                        android:paddingTop="8dp"
+                        />
+                    <TableRow
+                        android:id="@+id/tr_graph_deck_cmc_types"
+                        android:layout_width="match_parent"
+                        android:layout_height="16dp"
+                        android:layout_below="@id/tr_graph_deck_costs"
+                        android:layout_marginBottom="8dp"
+                        android:paddingStart="9dp"
+                        android:paddingEnd="9dp"
+                        />
+                </RelativeLayout>
+            </android.support.v4.widget.NestedScrollView>
+        </LinearLayout>
+
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            >
+
+
+            <FrameLayout
+                android:id="@+id/btn_cards_deck_principal"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@color/azulEscuro"
+                >
+                <TextView
+                    android:id="@+id/txt_cards_deck_principal"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:textColor="@color/cinzaClaro"
+                    android:textAlignment="gravity"
+                    android:gravity="center"
+                    android:textSize="12dp"
+                    android:text="@string/DeckMainBoard"
+                    />
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/btn_cards_deck_sideboard"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/bg_cabecalho_trans"
+
+                >
+                <TextView
+                    android:id="@+id/txt_cards_deck_sideboard"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:textColor="@color/cinzaClaro"
+                    android:textAlignment="gravity"
+                    android:gravity="center"
+                    android:textSize="12dp"
+                    android:text="@string/DeckSideboard"
+                    />
+
+            </FrameLayout>
+        </TableRow>
+    </LinearLayout>
+
+    <com.renanrossi.mtgcounter.SwipedViewPager
+        android:id="@+id/pager_deck_cards"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+</LinearLayout>

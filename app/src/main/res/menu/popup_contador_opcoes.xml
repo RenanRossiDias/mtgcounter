@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_adicionar_jogador"
+        android:title="@string/AdicionarJogador"/>
+
+    <item
+        android:id="@+id/menu_reiniciar"
+        android:title="@string/AlertResetarGuardarPartida"
+        />
+
+    <item
+        android:id="@+id/menu_dice_roll"
+        android:title="@string/TituloRolarDados"
+        />
+    <item
+        android:id="@+id/menu_ajuda"
+        android:title="@string/AjudaSobreTela"/>
+
+</menu>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <color name="colorPrimaryDark">#232f39</color>
+    <color name="colorPrimary">#ffffff</color>
+    <color name="colorAccent">#ffffff</color>
+
+
+    <color name="azulMarinho">#54769f</color>
+    <color name="sombra">#66000000</color>
+    <color name="sombraEscura">#a3000000</color>
+    <color name="poison">#81916f</color>
+    <color name="preto">#1a1a1a</color>
+    <color name="pretoVerdadeiro">#000</color>
+    <color name="verdeClaro">#8ace8b</color>
+    <color name="verde">#9fad81</color>
+    <color name="vermelhoClaro">#d48082</color>
+    <color name="vermelho">#734748</color>
+    <color name="azul">#4b7697</color>
+    <color name="amarelo">#e2df15</color>
+    <color name="azulPreto">#121518</color>
+    <color name="azulEscuro">#2c3c43</color>
+    <color name="azulEscuroTransparente">#c22c3c43</color>
+    <color name="cinzaClaro">#b6b6b6</color>
+    <color name="cinzaMedio">#3b3b3b</color>
+    <color name="cinzaEscuro">#3b3a3a</color>
+    <color name="roxo">#592980</color>
+    <color name="amareloEscuro">#75781d</color>
+    <color name="transparente">#00000000</color>
+    <color name="transparenteBranco">#00ffffff</color>
+    <color name="transparenteCinzaEscuro">#002b2b2b</color>
+    <color name="branco">#ffffff</color>
+    <color name="vetorEsmaecido">#646464</color>
+
+    <color name="fundo">#1A1A1A</color>
+    <color name="transparenteFundo">#001A1A1A</color>
+
+    <color name="cardAzul">#f331454d</color>
+    <color name="cardCinza">#3b3a3a</color>
+    <color name="solidCardAzul">#31454d</color>
+
+    <color name="azulLeve">#133a4d</color>
+    <color name="azulLeveTransparente">#b3133a4d</color>
+
+
+    <color name="transparenteCardCinza">#003b3a3a</color>
+    <color name="transparenteCardAzul">#0031454d</color>
+    <color name="branco75Transparente">#28ffffff</color>
+    <color name="branco50Transparente">#80ffffff</color>
+    <color name="branco35Transparente">#5affffff</color>
+
+    <color name="contadorVerde">#90517855</color>
+    <color name="contadorVermelho">#90734748</color>
+    <color name="contadorPoison">#9081916f</color>
+    <color name="contadorPreto">#282828</color>
+    <color name="contadorBranco">#d2d2d2</color>
+
+    <color name="manaBranca">#FFFBDB</color>
+    <color name="manaVerde">#61a375</color>
+    <color name="manaAzul">#A2D9F7</color>
+    <color name="manaVermelha">#BE6868</color>
+    <color name="manaPreta">#9D9E9E</color>
+    <color name="manaDesativada">#80000000</color>
+
+    <color name="corCriatura">#A2D9F7</color>
+    <color name="corAura">#56698F</color>
+    <color name="corInstant">#F5B2B6</color>
+    <color name="corSorcery">#A979B3</color>
+    <color name="corEncantamento">#57A7B3</color>
+    <color name="corPlaneswalker">#DCCF73</color>
+    <color name="corArtefato">#86776F</color>
+    <color name="corTerreno">#F08365</color>
+
+
+
+
+
+    <color name="azulEscuroBackup">#174961</color>
+    <color name="cinzaEscuroBackup">#303030</color>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="20dp"
+    android:layout_height="20dp"
+    android:layout_marginStart="5dp"
+    android:layout_marginTop="20dp"
+    android:background="@drawable/bg_round_menu_btn"
+    android:textColor="@color/azulEscuro"
+    android:textAlignment="gravity"
+    android:gravity="center"
+    android:textSize="10dp"
+    />

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.renanrossi.mtgcounter">
+
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_mtgc"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity android:name=".MainActivity"
+            >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".TelaContadores" />
+        <activity android:name=".TelaContador"
+            />
+        <activity
+            android:name=".TelaDecks"
+            android:screenOrientation="portrait"
+            />
+        <activity
+            android:name=".TelaAddDeck"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".TelaDeck"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".TelaBuscaCartas"
+            android:windowSoftInputMode="stateHidden"
+            android:permission="android.permission.INTERNET"
+            android:screenOrientation="portrait"/>
+        <activity
+            android:name=".TelaQRC"
+            android:screenOrientation="portrait" />
+        <activity
+            android:name=".TelaCardsWish"
+            android:screenOrientation="portrait" />
+
+        <activity android:name=".TelaPlayTest"
+            android:screenOrientation="portrait"/>
+
+        <activity android:name=".TelaConfiguracoes"
+            android:screenOrientation="portrait"
+            />
+        <activity android:name=".TelaPartidas"
+            android:screenOrientation="portrait"
+            android:immersive="true"
+            />
+        <activity android:name=".TelaIntro"
+            android:screenOrientation="portrait"
+            android:immersive="true"
+            />
+
+
+    </application>
+
+
+</manifest>

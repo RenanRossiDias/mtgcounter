@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+android:background="@color/transparente"
+    >
+
+    <LinearLayout
+        android:id="@+id/ll_dialog_body"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingEnd="@dimen/PaddingIconesContador"
+        android:paddingStart="@dimen/PaddingIconesContador"
+        android:paddingBottom="@dimen/PaddingIconesActivityBar"
+        style="@style/CardAzul"
+        >
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/DeckSideMain"
+            android:padding="@dimen/PaddingIconesActivityBar"
+            style="@style/MtgcTextView5centered"
+            />
+
+        <TextView
+            android:id="@+id/txt_card_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="@dimen/PaddingIconesContador"
+            style="@style/MtgcTextView2branco"
+            />
+        <TextView
+            android:id="@+id/txt_card_set"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="@dimen/PaddingIconesContador"
+            style="@style/MtgcTextView2"
+            />
+
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            >
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/DeckMainBoard"
+                android:layout_weight="1"
+                android:layout_gravity="center"
+                style="@style/MtgcTextView2"
+                />
+
+            <TextView
+                android:id="@+id/txt_card_mainboard_qtd"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                style="@style/MtgcTextViewIndicador"
+                />
+
+            <ImageView
+                android:id="@+id/img_btn_mais"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:src="@drawable/ic_add_up"
+                />
+        </TableRow>
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            >
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="@string/DeckSideboard"
+                android:layout_weight="1"
+                android:layout_gravity="center"
+                style="@style/MtgcTextView2"
+                />
+
+            <TextView
+                android:id="@+id/txt_card_sideboard_qtd"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                style="@style/MtgcTextViewIndicador"
+                />
+
+            <ImageView
+                android:id="@+id/img_btn_menos"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:src="@drawable/ic_less_down"
+                />
+        </TableRow>
+
+
+    </LinearLayout>
+
+    <TableRow
+        android:layout_below="@id/ll_dialog_body"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/MargemMinimaCard"
+        android:layout_marginStart="@dimen/MargemLateralCard"
+        android:layout_marginEnd="@dimen/MargemLateralCard"
+        >
+
+        <ImageView
+            android:id="@+id/img_btn_voltar"
+            style="@style/BtnAlertVoltar"
+            />
+
+        <ImageView
+            android:id="@+id/img_btn_ok"
+            style="@style/BtnAlertOk"
+            />
+
+    </TableRow>
+
+</RelativeLayout>

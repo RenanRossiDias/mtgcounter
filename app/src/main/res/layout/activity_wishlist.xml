@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/preto"
+    >
+
+    <com.renanrossi.mtgcounter.SwipedViewPager
+        android:id="@+id/viewCartaPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+    </com.renanrossi.mtgcounter.SwipedViewPager>
+
+
+    <TextView
+        android:id="@+id/activity_header"
+        android:text="@string/ListaDesejosTitulo"
+        style="@style/MtgcActivityHeaderTextView"
+        />
+    <View
+        android:layout_below="@id/activity_header"
+        style="@style/SombraCardAlta"
+        />
+
+    <ImageView
+        android:id="@+id/btn_config"
+        style="@style/ActySubBtn"
+        android:src="@drawable/ic_dots_vert_azul" />
+</RelativeLayout>

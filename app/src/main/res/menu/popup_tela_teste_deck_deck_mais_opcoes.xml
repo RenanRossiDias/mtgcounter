@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    >
+
+    <item
+        android:id="@+id/menu_buscar"
+        android:visible="true"
+        android:title="@string/PopupDeckTestBuscar"
+        android:icon="@drawable/ic_lupa_cinza"
+        />
+
+    <item
+        android:id="@+id/menu_embaralhar"
+        android:visible="true"
+        android:title="@string/PopupDeckTestEmbaralhar"
+        />
+
+    <item
+        android:id="@+id/menu_reiniciar"
+        android:visible="true"
+        android:title="@string/PopupDeckTestReiniciar"
+        />
+
+    <item
+        android:id="@+id/menu_muligan"
+        android:visible="true"
+        android:title="@string/PopupDeckTestMuligan"
+        />
+</menu>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fundo"
+    >
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="@dimen/DistanciaTopActivityBar"
+            >
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/CardCinza"
+                >
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    style="@style/MtgcTextView2branco"
+                    android:text="@string/ConfiguracoesDeCartas"
+                    />
+            </TableRow>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/MargemMinimaCard"
+                android:orientation="vertical"
+                android:padding="@dimen/PaddingIconesContador"
+                style="@style/CardCinza"
+                >
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/MargemLateralCard"
+                    >
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="2"
+                        android:padding="@dimen/PaddingIconesActivityBar"
+                        style="@style/MtgcTextView2cve"
+                        android:text="@string/DownloadAutomImagens"
+                        />
+                    <Switch
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:layout_gravity="center"
+                        style="@style/MtgcSwitch"
+                        />
+                </TableRow>
+
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/MargemLateralCard"
+                    >
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="2"
+                        android:padding="@dimen/PaddingIconesActivityBar"
+                        style="@style/MtgcTextView2cve"
+                        android:text="@string/TamanhoCacheImagens"
+                        />
+
+                    <SeekBar
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:padding="@dimen/PaddingIconesActivityBar"
+                        style="@style/MtgcSwitch"
+                        />
+
+                </TableRow>
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/MargemLateralCard"
+                    >
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="2"
+                        android:padding="@dimen/PaddingIconesActivityBar"
+                        style="@style/MtgcTextView2cve"
+                        android:text="@string/IntervaloAtualizacaoPrecos"
+                        />
+
+                    <SeekBar
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:padding="@dimen/PaddingIconesActivityBar"
+                        style="@style/MtgcSwitch"
+                        />
+
+                </TableRow>
+
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/MargemLateralCard"
+                    >
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="2"
+                        android:padding="@dimen/PaddingIconesActivityBar"
+                        style="@style/MtgcTextView2cve"
+                        android:text="@string/AcessarInfoCartas"
+                        />
+
+
+
+                </TableRow>
+
+            </LinearLayout>
+
+
+
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/activity_header"
+        android:text="@string/MainMenuConfiguracoes"
+        style="@style/MtgcActivityHeaderTextView"
+        />
+
+</RelativeLayout>

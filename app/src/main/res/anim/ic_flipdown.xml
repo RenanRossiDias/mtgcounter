@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fillAfter="true"
+    >
+
+    <scale
+        android:duration="300"
+        android:fromXScale="100%"
+        android:fromYScale="100%"
+        android:toXScale="250%"
+        android:toYScale="250%"
+        android:pivotX="50%"
+        android:pivotY="50%"
+        android:repeatMode="reverse"
+        android:repeatCount="1"/>
+
+    <rotate
+        android:duration="600"
+        android:pivotX="50%"
+        android:pivotY="50%"
+        android:fromDegrees="0"
+        android:toDegrees="180"
+        >
+    </rotate>
+
+
+    <translate
+        android:startOffset="100"
+        android:duration="600"
+        android:fromXDelta="0"
+        android:toXDelta="-250%"
+        />
+
+
+</set>

@@ -1,0 +1,379 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme.   -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+
+        <!--  Customize your theme here.-->
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorAccent">@color/colorAccent</item>
+
+    </style>
+
+
+    <style name="MtgcActivityHeaderTextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/AlturaActivityBar</item>
+        <item name="android:background">@drawable/bg_cabecalho_menu_principal</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textSize">@dimen/FonteActivityBar</item>
+    </style>
+
+
+
+    <style name="MainMenuCard">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">130dp</item>
+        <item name="android:background">@color/cardAzul</item>
+        <item name="android:layout_marginTop">@dimen/MargemAlturaCard</item>
+        <item name="android:layout_marginBottom">@dimen/MargemAlturaCard</item>
+        <item name="android:layout_marginStart">@dimen/MargemLateralCard</item>
+        <item name="android:layout_marginEnd">@dimen/MargemLateralCard</item>
+    </style>
+
+    <style name="MtgcEditText1">
+        <item name="android:textColor">@color/azulEscuro</item>
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">14dp</item>
+    </style>
+
+    <style name="ActySubBtnBottom">
+        <item name="android:layout_width">@dimen/QuadradoIconeActivityBar</item>
+        <item name="android:layout_height">@dimen/QuadradoIconeActivityBar</item>
+        <item name="android:layout_marginTop">80dp</item>
+        <item name="android:layout_marginEnd">20dp</item>
+        <item name="android:background">@drawable/bg_round_menu_btn</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_alignParentEnd">true</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textSize">12dp</item>
+    </style>
+    <style name="ActySubBtn">
+        <item name="android:layout_width">@dimen/QuadradoIconeActivityBar</item>
+        <item name="android:layout_height">@dimen/QuadradoIconeActivityBar</item>
+        <item name="android:layout_marginStart">@dimen/MargemIconeActivityBar</item>
+        <item name="android:layout_marginTop">@dimen/MargemIconeActivityBar</item>
+        <item name="android:layout_marginEnd">20dp</item>
+        <item name="android:layout_marginBottom">@dimen/MargemIconeActivityBar</item>
+        <item name="android:background">@drawable/bg_round_menu_btn</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_alignParentEnd">true</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textSize">12dp</item>
+    </style>
+
+    <style name="MtgcSwitch">
+        <item name="android:thumb">@drawable/ic_switch_thumb</item>
+        <item name="android:track">@drawable/bg_track</item>
+    </style>
+
+    <style name="SombraCardAlta">
+        <item name="android:layout_height">20dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:background">@drawable/bg_shadow_from_top</item>
+    </style>
+
+    <style name="SombraCardAltíssima">
+        <item name="android:layout_height">70dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:background">@drawable/bg_shadow_from_top</item>
+    </style>
+
+    <style name="SombraCardMedia">
+        <item name="android:layout_height">10dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:background">@drawable/bg_shadow_from_top</item>
+        <item name="android:layout_marginStart">4dp</item>
+        <item name="android:layout_marginEnd">4dp</item>
+    </style>
+
+    <style name="SombraCardBaixa">
+        <item name="android:layout_height">5dp</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:background">@drawable/bg_shadow_from_top</item>
+    </style>
+
+
+    <style name="MtgcTextView1">
+        <item name="android:textColor">@color/cinzaClaro</item>
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textSize">10dp</item>
+    </style>
+
+    <style name="MtgcTextView1branco">
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textSize">10dp</item>
+    </style>
+
+    <style name="MtgcTextView1centered">
+        <item name="android:textColor">@color/cinzaClaro</item>
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">10dp</item>
+    </style>
+
+    <style name="MtgcTextView1centeredBranco">
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">10dp</item>
+    </style>
+
+    <style name="MtgcTextView1centeredPreto">
+        <item name="android:textColor">@color/fundo</item>
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">10dp</item>
+    </style>
+
+    <style name="MtgcTextView2">
+        <item name="android:textColor">@color/cinzaClaro</item>
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">12dp</item>
+    </style>
+
+    <style name="MtgcTextView2branco">
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">12dp</item>
+    </style>
+
+
+    <style name="MtgcTextView2cve">
+        <item name="android:textColor">@color/cinzaClaro</item>
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textSize">12dp</item>
+    </style>
+
+    <style name="MtgcTextView2cvd">
+        <item name="android:textColor">@color/cinzaClaro</item>
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">center_vertical|end</item>
+        <item name="android:textSize">12dp</item>
+    </style>
+
+    <style name="MtgcTextView3">
+        <item name="android:textColor">@color/cinzaClaro</item>
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">15dp</item>
+    </style>
+
+    <style name="MtgcTextView4">
+        <item name="android:textColor">@color/cinzaClaro</item>
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textSize">15dp</item>
+    </style>
+
+    <style name="MtgcTextView5">
+        <item name="android:gravity">start</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textSize">@dimen/FonteActivityBar</item>
+    </style>
+
+    <style name="MtgcTextView5centered">
+        <item name="android:gravity">center</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textSize">@dimen/FonteActivityBar</item>
+    </style>
+
+    <style name="MtgcTextView6">
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textSize">20dp</item>
+    </style>
+
+    <style name="MtgcTextView6endBottom">
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">end|bottom</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textSize">20dp</item>
+    </style>
+
+    <style name="MtgcTextView6centered">
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textSize">20dp</item>
+    </style>
+
+    <style name="MtgcCardAlert">
+        <item name="android:orientation">vertical</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingEnd">@dimen/PaddingIconesContador</item>
+        <item name="android:paddingStart">@dimen/PaddingIconesContador</item>
+        <item name="android:paddingBottom">@dimen/PaddingIconesContador</item>
+        <item name="android:background">@color/cardAzul</item>
+        <item name="android:layout_marginStart">@dimen/MargemLateralCard</item>
+        <item name="android:layout_marginEnd">@dimen/MargemLateralCard</item>
+    </style>
+
+    <style name="MtgcTitleAlert">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">4</item>
+        <item name="android:paddingTop">@dimen/PaddingIconesActivityBar</item>
+        <item name="android:paddingBottom">40dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textSize">@dimen/FonteActivityBar</item>
+    </style>
+
+    <style name="MtgcTextView7">
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:textColor">@color/cinzaClaro</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">12dp</item>
+    </style>
+
+    <style name="MtgcTextView8">
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">50dp</item>
+    </style>
+
+    <style name="MtgcTextView10">
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/azulLeve</item>
+        <item name="android:textSize">10dp</item>
+    </style>
+
+    <style name="MtgcTextView11">
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:textColor">@color/cinzaClaro</item>
+        <item name="android:textStyle">italic</item>
+        <item name="android:textSize">8dp</item>
+    </style>
+
+    <style name="MtgcTextView9">
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">end|center_horizontal</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textSize">22dp</item>
+    </style>
+    <style name="MtgcTextView9center">
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textSize">22dp</item>
+    </style>
+
+    <style name="MtgcTextViewIndicadorTotal">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">30dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/branco50Transparente</item>
+        <item name="android:textSize">20dp</item>
+    </style>
+
+    <style name="ImgBgIndicador">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">60dp</item>
+        <item name="android:layout_marginTop">@dimen/AlturaActivityBar</item>
+        <item name="android:src">@drawable/ic_headcount</item>
+        <item name="android:layout_centerHorizontal">true</item>
+    </style>
+
+    <style name="MtgcTextViewIndicadorAtual">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:layout_marginTop">45dp</item>
+        <item name="android:textSize">25dp</item>
+    </style>
+
+    <style name="MtgcTextViewIndicador">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/branco50Transparente</item>
+        <item name="android:textSize">20dp</item>
+    </style>
+
+    <style name="MtgcCost">
+        <item name="android:gravity">center_vertical|end</item>
+        <item name="android:textAlignment">gravity</item>
+        <item name="android:textColor">@color/branco</item>
+        <item name="android:textSize">8dp</item>
+    </style>
+
+    <style name="CardCinza">
+        <item name="android:background">@color/cardCinza</item>
+        <item name="android:layout_marginStart">@dimen/MargemLateralCard</item>
+        <item name="android:layout_marginEnd">@dimen/MargemLateralCard</item>
+    </style>
+
+    <style name="CardAzul">
+        <item name="android:background">@color/cardAzul</item>
+        <item name="android:layout_marginStart">@dimen/MargemLateralCard</item>
+        <item name="android:layout_marginEnd">@dimen/MargemLateralCard</item>
+    </style>
+
+    <style name="CardBranco">
+        <item name="android:background">@color/branco</item>
+        <item name="android:layout_marginStart">@dimen/MargemLateralCard</item>
+        <item name="android:layout_marginEnd">@dimen/MargemLateralCard</item>
+    </style>
+
+    <style name="IndicadorCubico">
+        <item name="android:layout_width">100dp</item>
+        <item name="android:layout_height">@dimen/QuadradoBarraIndicadoresSelecionado</item>
+        <item name="android:layout_marginTop">100dp</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:layout_centerHorizontal">true</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="IndicadorCubicoBottom">
+        <item name="android:layout_width">100dp</item>
+        <item name="android:layout_height">@dimen/QuadradoBarraIndicadoresSelecionado</item>
+        <item name="android:layout_gravity">center_horizontal</item>
+        <item name="android:layout_centerHorizontal">true</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="BtnAlertOk">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">50dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginStart">@dimen/MargemMinimaCardMetade</item>
+        <item name="android:background">@color/cardCinza</item>
+        <item name="android:src">@drawable/ic_ok</item>
+    </style>
+
+    <style name="BtnAlertVoltar">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">50dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginEnd">@dimen/MargemMinimaCardMetade</item>
+        <item name="android:background">@color/cardCinza</item>
+        <item name="android:src">@drawable/ic_voltar_branco</item>
+    </style>
+
+
+</resources>

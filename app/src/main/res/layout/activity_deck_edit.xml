@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fundo">
+
+
+<ScrollView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+<FrameLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        style="@style/CardCinza"
+        android:layout_marginTop="@dimen/DistanciaTopActivityBar"
+        android:layout_marginBottom="@dimen/DistanciaBotActivityBar"
+        >
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="@string/NomeDeckHint"
+            android:textColor="@color/cinzaClaro"
+            android:textSize="15dp"
+            android:textAlignment="gravity"
+            android:gravity="bottom"
+            android:textStyle="bold"
+            android:paddingStart="20dp"/>
+
+        <EditText
+            android:id="@+id/edt_nome"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:textAlignment="gravity"
+            android:gravity="center_vertical"
+            android:textColorHint="@color/cinzaClaro"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:textColor="@color/branco"
+            android:textSize="40dp"
+            android:textStyle="bold"
+            android:digits="@string/LimitarParaTipoAlfaNumérico"
+            android:inputType="textCapWords"
+            android:singleLine="true"
+            />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="@string/FormatoHint"
+            android:textColor="@color/cinzaClaro"
+            android:textSize="15dp"
+            android:textAlignment="gravity"
+            android:gravity="bottom"
+            android:textStyle="bold"
+            android:paddingStart="20dp"/>
+
+        <Spinner
+            android:id="@+id/spin_formato"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:padding="0sp"
+            android:background="@color/cinzaEscuro"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:text="@string/BaseManaHint"
+            android:textColor="@color/cinzaClaro"
+            android:textSize="15dp"
+            android:textStyle="bold"
+            android:textAlignment="gravity"
+            android:gravity="bottom"
+            android:paddingStart="20dp"/>
+
+
+        <TableRow
+            android:id="@+id/tr_cores_container"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:orientation="horizontal">
+            <ImageView
+                android:id="@+id/btn_mana_branca"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/bg_btn_cinza_to_azul"
+                android:src="@drawable/ic_mana_branca"
+                android:padding="8dp"/>
+            <ImageView
+                android:id="@+id/btn_mana_verde"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/bg_btn_cinza_to_azul"
+                android:src="@drawable/ic_mana_verde"
+                android:padding="8dp"/>
+            <ImageView
+                android:id="@+id/btn_mana_azul"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/bg_btn_cinza_to_azul"
+                android:src="@drawable/ic_mana_azul"
+                android:padding="8dp"/>
+            <ImageView
+                android:id="@+id/btn_mana_vermelha"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/bg_btn_cinza_to_azul"
+                android:src="@drawable/ic_mana_vermelha"
+                android:padding="8dp"/>
+            <ImageView
+                android:id="@+id/btn_mana_preta"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@drawable/bg_btn_cinza_to_azul"
+                android:src="@drawable/ic_mana_preta"
+                android:padding="8dp"/>
+        </TableRow>
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                />
+            <CheckBox
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:paddingStart="10dp"
+                android:checked="true"
+                android:buttonTint="@color/branco"
+                android:text="@string/DeixarCoresAutomaticas"
+                android:textColor="@color/cinzaClaro"
+                android:textSize="12dp"
+                android:textAlignment="gravity"
+
+                />
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                />
+        </TableRow>
+    </LinearLayout>
+
+</FrameLayout>
+
+
+</ScrollView>
+
+
+
+    <ImageView
+        android:id="@+id/btn_resetar_edição"
+        style="@style/ActySubBtnBottom"
+        android:src="@drawable/ic_resetar_campos_inativo"
+        />
+
+    <TextView
+        android:id="@+id/activity_header"
+        android:text="@string/EditarDeck"
+        style="@style/MtgcActivityHeaderTextView"
+        />
+    <View
+        android:layout_below="@id/activity_header"
+        style="@style/SombraCardAltíssima"
+        />
+
+    <ImageView
+        android:id="@+id/btn_salvar_deck"
+        android:layout_width="@dimen/QuadradoIconePrincipalActivityBar"
+        android:layout_height="@dimen/QuadradoIconePrincipalActivityBar"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="@dimen/MargemIconeActivityBar"
+        android:background="@drawable/bg_round_menu_btn"
+        android:padding="20dp"
+        android:src="@drawable/ic_ok_azul" />
+    </RelativeLayout>

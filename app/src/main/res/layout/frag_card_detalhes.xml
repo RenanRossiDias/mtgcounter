@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.v4.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll_card_info"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+
+        >
+
+
+        <LinearLayout
+
+            android:id="@+id/card_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@+id/card_img"
+            android:orientation="vertical"
+            android:layout_marginTop="150dp"
+            style="@style/CardCinza"
+            >
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                >
+                <ImageView
+                    android:id="@+id/card_row_raridade"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ic_rarity_common"
+                    />
+
+                <TextView
+                    android:id="@+id/card_row_custo"
+                    android:layout_width="100dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="end"
+                    android:padding="@dimen/PaddingIconesActivityBar"
+                    style="@style/MtgcCost"
+                    />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/card_detalhes_artista"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="italic"
+                style="@style/MtgcTextView1centered"
+                />
+
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/PaddingIconesTelaContador"
+                >
+                <ImageView
+                    android:id="@+id/btn_wish_card"
+                    android:layout_width="70dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/ic_main_presente"
+                    android:padding="@dimen/PaddingIconesActivityBar"
+                    />
+                <TextView
+                    android:id="@+id/card_row_nome"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_gravity="center"
+                    style="@style/MtgcTextView5centered"
+                    />
+                <ImageView
+                    android:id="@+id/btn_card_mais_opcoes"
+                    android:layout_width="70dp"
+                    android:layout_height="50dp"
+                    android:src="@drawable/ic_dots_vert"
+                    android:padding="@dimen/PaddingIconesActivityBar"
+                    />
+            </TableRow>
+        </LinearLayout>
+
+        <FrameLayout
+            android:id="@+id/card_prices"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_below="@id/card_name"
+            android:layout_marginTop="@dimen/MargemMinimaCard"
+            android:paddingStart="@dimen/PaddingIconesContador"
+            android:paddingEnd="@dimen/PaddingIconesContador"
+            style="@style/CardCinza"
+            >
+
+           <TableRow
+               android:layout_width="wrap_content"
+               android:layout_height="match_parent"
+               android:layout_gravity="start"
+               >
+               <ImageView
+                   android:layout_width="30dp"
+                   android:layout_height="match_parent"
+                   android:src="@drawable/ic_arr_down_left_green"
+                   android:padding="@dimen/PaddingIconesActivityBar"
+                   />
+               <TextView
+                   android:id="@+id/txt_price_low"
+                   android:layout_width="wrap_content"
+                   android:layout_height="match_parent"
+                   style="@style/MtgcTextView1branco"
+
+                   />
+           </TableRow>
+
+
+
+            <TableRow
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                >
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/ic_circle_outline_yellow"
+                    android:padding="@dimen/PaddingIconesActivityBar"
+                    />
+                <TextView
+                    android:id="@+id/txt_price_medium"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    style="@style/MtgcTextView1branco"
+
+                    />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_gravity="end"
+                >
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="match_parent"
+                    android:src="@drawable/ic_arr_up_right_red"
+                    android:padding="@dimen/PaddingIconesActivityBar"
+                    />
+                <TextView
+                    android:id="@+id/txt_price_high"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    style="@style/MtgcTextView1branco"
+
+                    />
+            </TableRow>
+        </FrameLayout>
+        <View
+            android:layout_below="@id/card_prices"
+            android:layout_marginStart="@dimen/MargemLateralCard"
+            android:layout_marginEnd="@dimen/MargemLateralCard"
+            style="@style/SombraCardBaixa"
+            />
+
+
+        <RelativeLayout
+            android:id="@+id/card_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/card_prices"
+            android:layout_marginTop="@dimen/MargemLateralCard"
+            style="@style/CardCinza"
+            >
+
+            <FrameLayout
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                >
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="top"
+                    android:src="@drawable/ic_bg_canto_preto"
+
+                    />
+                <TextView
+                    android:id="@+id/txt_qtd_cards"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="top"
+                    android:paddingTop="@dimen/PaddingIconesContador"
+                    android:paddingStart="@dimen/PaddingIconesContador"
+                    style="@style/MtgcTextView6"
+                    />
+            </FrameLayout>
+                <TextView
+                    android:id="@+id/card_row_tipo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingTop="@dimen/PaddingIconesContador"
+                    style="@style/MtgcTextView2branco"
+                    />
+                <TextView
+                    android:id="@+id/card_row_edicao"
+                    android:layout_below="@id/card_row_tipo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/MtgcTextView2"
+                    android:textStyle="italic"
+                    />
+                <TextView
+                    android:id="@+id/card_row_poder_resistencia"
+                    android:layout_below="@id/card_row_edicao"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingBottom="@dimen/PaddingIconesActivityBar"
+                    style="@style/MtgcTextView5centered"
+                    />
+
+        </RelativeLayout>
+
+        <LinearLayout
+            android:id="@+id/card_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/card_body"
+            android:orientation="vertical"
+            android:padding="@dimen/PaddingIconesActivityBar"
+            style="@style/CardCinza"
+            >
+            <TextView
+                android:id="@+id/txt_card_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/MtgcTextView1centered"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/card_bottom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/card_info"
+            android:orientation="horizontal"
+            style="@style/CardCinza"
+            >
+            <TextView
+                android:id="@+id/card_detalhes_flavor"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textStyle="italic"
+                android:paddingBottom="@dimen/PaddingIconesContador"
+                style="@style/MtgcTextView1centered"
+                />
+            </LinearLayout>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/card_bottom"
+            android:baselineAligned="false"
+            android:layout_marginTop="@dimen/MargemMinimaCard"
+            android:layout_marginBottom="@dimen/MargemLateralCard"
+            >
+
+            <LinearLayout
+                android:id="@+id/ll_legalities_container"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginEnd="2dp"
+                android:baselineAligned="false"
+                android:orientation="vertical"
+                style="@style/CardCinza"
+                >
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/PaddingIconesActivityBar"
+                    style="@style/MtgcTextView2branco"
+                    android:text="@string/LegalidadesTitulo"
+                    />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="2dp"
+                style="@style/CardCinza"
+                >
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="@dimen/PaddingIconesActivityBar"
+                    style="@style/MtgcTextView2branco"
+                    android:text="@string/ObservacoesTitulo"
+                    />
+
+                <TextView
+                    android:id="@+id/txt_card_detalhes_obs"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    style="@style/MtgcTextView1centered"
+                    />
+                <ImageView
+                    android:id="@+id/btn_card_detalhes_obs_edit"
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:background="@color/cinzaEscuro"
+                    android:src="@drawable/ic_editname"
+                    android:padding="3dp"
+                    />
+
+            </LinearLayout>
+
+        </TableRow>
+        <ImageView
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/DistanciaTopActivityBar"
+            android:layout_width="136dp"
+            android:layout_height="188dp"
+            android:adjustViewBounds="false"
+            android:src="@drawable/ic_mtgc"
+            android:scaleType="fitCenter"
+            />
+
+        <ImageView
+            android:id="@+id/card_img"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="@dimen/DistanciaTopActivityBar"
+            android:layout_width="136dp"
+            android:layout_height="188dp"
+            android:adjustViewBounds="false"
+            android:scaleType="fitCenter"
+            />
+
+
+    </RelativeLayout>
+
+</android.support.v4.widget.NestedScrollView>

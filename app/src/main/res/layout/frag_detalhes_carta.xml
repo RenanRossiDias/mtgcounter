@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.v4.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scroll_card_info"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:scrollbarSize="6dp"
+    android:background="@color/preto"
+    android:scrollbarThumbVertical="@drawable/scrollbar"
+    android:fadeScrollbars="true"
+    >
+
+    <android.support.percent.PercentRelativeLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="50dp"
+        android:paddingBottom="20dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        >
+
+        <TableRow
+            android:id="@+id/tr_card_loading"
+            android:layout_alignParentTop="true"
+            android:layout_width="match_parent"
+            android:layout_height="270dp"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            >
+            <ImageView
+                android:id="@+id/card_img_loading"
+                android:layout_height="match_parent"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:adjustViewBounds="false"
+                android:padding="65dp"
+                />
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                />
+        </TableRow>
+
+
+        <LinearLayout
+            android:layout_below="@id/tr_card_loading"
+            android:id="@+id/ll_intro_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/cinzaEscuro"
+            >
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/azulEscuro"
+                >
+
+                <ImageView
+                    android:id="@+id/card_row_raridade"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    />
+
+
+                <TextView
+                    android:id="@+id/card_row_nome"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="6"
+                    android:gravity="start"
+                    android:paddingStart="10dp"
+                    android:padding="10dp"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/branco"
+                    android:textSize="15dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/card_row_custo"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="3"
+                    android:gravity="end"
+                    android:padding="10dp"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/branco"
+                    android:textSize="13dp" />
+            </TableRow>
+
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:background="@color/azulEscuro"
+                >
+
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:padding="7dp" />
+
+                <TextView
+                    android:id="@+id/card_row_tipo"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="9"
+                    android:gravity="start"
+                    android:paddingStart="8dp"
+                    android:paddingEnd="8dp"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/cinzaClaro"
+                    android:textSize="11dp" />
+            </TableRow>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                >
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_weight="9"
+                    >
+
+                    <TextView
+                        android:id="@+id/card_row_poder_resistencia"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center_vertical"
+                        android:padding="10dp"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco"
+                        android:textSize="14dp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/txt_card_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:isScrollContainer="true"
+                        android:padding="10dp"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/cinzaClaro"
+                        android:textSize="13dp"
+                        android:textStyle="italic"
+
+                        />
+
+
+
+                    <TextView
+                        android:id="@+id/card_row_edicao"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:padding="10dp"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco"
+                        android:textSize="11dp"
+                        android:textStyle="italic" />
+
+
+                    <TextView
+                        android:id="@+id/card_detalhes_flavor"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="start"
+                        android:padding="10dp"
+                        android:textAlignment="textStart"
+                        android:textColor="@color/cinzaClaro"
+                        android:textSize="12dp"
+                        android:textStyle="italic" />
+
+
+                    <TextView
+                        android:id="@+id/card_detalhes_artista"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:padding="10dp"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/cinzaClaro"
+                        android:textSize="11dp" />
+
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+
+
+
+
+        <LinearLayout
+            android:layout_below="@id/ll_intro_info"
+            app:layout_widthPercent="50%"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:paddingEnd="2.5dp"
+            android:orientation="vertical"
+            >
+            <TextView
+                android:id="@+id/card_legality_header"
+                android:layout_height="40dp"
+                android:layout_width="match_parent"
+                android:layout_marginTop="5dp"
+                android:background="@color/azulEscuro"
+                android:gravity="center_vertical"
+                android:paddingStart="8dp"
+                android:text="@string/LegalidadesTitulo"
+                android:textAlignment="gravity"
+                android:textColor="@color/branco"
+                android:textSize="12dp"
+                android:textStyle="italic"
+                />
+
+            <com.renanrossi.mtgcounter.NonScrollableListView
+                android:id="@+id/card_legalities_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/cinzaEscuro"
+                android:dividerHeight="1dp"
+                android:headerDividersEnabled="true"
+                android:scrollbarSize="6dp"
+                android:scrollbarThumbVertical="@drawable/scrollbar"
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_below="@id/ll_intro_info"
+            app:layout_widthPercent="50%"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:paddingStart="2.5dp"
+            android:layout_alignParentEnd="true"
+            android:orientation="vertical"
+            >
+            <TextView
+                android:id="@+id/card_detalhes_obs_header"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:layout_marginTop="5dp"
+                android:background="@color/azulEscuro"
+                android:gravity="center_vertical"
+                android:paddingStart="8dp"
+                android:text="@string/ObservacoesTitulo"
+                android:textAlignment="gravity"
+                android:textColor="@color/branco"
+                android:textSize="12dp"
+                android:textStyle="italic" />
+
+
+            <TextView
+                android:id="@+id/txt_card_detalhes_obs"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbarSize="6dp"
+                android:background="@color/cinzaEscuro"
+                android:textColor="@color/cinzaClaro"
+                android:textSize="12dp"
+                android:textStyle="italic"
+                android:padding="9dp"
+                android:textAlignment="textStart"
+                />
+
+            <ImageView
+                android:id="@+id/btn_card_detalhes_obs_edit"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:background="@color/cinzaEscuro"
+                android:src="@drawable/ic_editname"
+                android:padding="8dp"
+                />
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:id="@+id/lay_fragdet_card_deck"
+            app:layout_widthPercent="50%"
+            android:layout_height="200dp"
+            android:orientation="vertical"
+            android:layout_alignParentEnd="true"
+            android:visibility="gone"
+            >
+            <TableRow
+                android:id="@+id/btn_usar_capa_card"
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:layout_weight="1"
+                >
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:padding="5dp"
+                    android:src="@drawable/ic_flag_cinza" />
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    android:textAlignment="gravity"
+                    android:gravity="center_vertical"
+                    android:textColor="@color/cinzaClaro"
+                    android:padding="5dp"
+                    android:textSize="12dp"
+                    android:text="@string/BotaoUsarComoCapaDeck"
+                    />
+            </TableRow>
+
+            <TableRow
+                android:id="@+id/btn_editar_qtd_card2"
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:layout_weight="1"
+                >
+                <TextView
+                    android:id="@+id/txt_card_qtd2"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:padding="5dp"
+                    android:textAlignment="gravity"
+                    android:gravity="center"
+                    android:textSize="16dp"
+                    android:textColor="@color/cinzaClaro"
+                    />
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    android:textAlignment="gravity"
+                    android:gravity="center_vertical"
+                    android:textColor="@color/cinzaClaro"
+                    android:padding="5dp"
+                    android:textSize="12dp"
+                    android:text="@string/BotaoEditarQuantidade"
+                    />
+            </TableRow>
+
+
+            <TableRow
+                android:id="@+id/btn_remover_deck_card"
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:layout_weight="1"
+                >
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:padding="5dp"
+                    android:src="@drawable/ic_lixeira" />
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    android:textAlignment="gravity"
+                    android:gravity="center_vertical"
+                    android:textColor="@color/cinzaClaro"
+                    android:padding="5dp"
+                    android:textSize="12dp"
+                    android:text="@string/BotaoRemoverCartaDeck"
+                    />
+            </TableRow>
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:id="@+id/lay_fragdet_card"
+            app:layout_widthPercent="50%"
+            android:layout_height="220dp"
+            android:orientation="vertical"
+            android:layout_alignParentEnd="true"
+            >
+            <TableRow
+                android:id="@+id/btn_comprar_card"
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:layout_margin="5dp"
+                android:layout_weight="1"
+                android:background="@color/cinzaEscuro"
+                >
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:padding="5dp"
+                    android:src="@drawable/ic_price" />
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    android:textAlignment="gravity"
+                    android:gravity="center_vertical"
+                    android:textColor="@color/cinzaClaro"
+                    android:padding="5dp"
+                    android:textSize="12dp"
+                    android:text="@string/BotaoComprarCarta"
+                    />
+            </TableRow>
+
+            <TableRow
+                android:id="@+id/btn_wish_card"
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:layout_margin="5dp"
+                android:background="@color/cinzaEscuro"
+                android:layout_weight="1"
+                >
+                <ImageView
+                    android:id="@+id/img_card_wish"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:padding="5dp"
+                    android:src="@drawable/ic_wish" />
+                <TextView
+                    android:id="@+id/txt_card_wish"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    android:textAlignment="gravity"
+                    android:gravity="center_vertical"
+                    android:textColor="@color/cinzaClaro"
+                    android:padding="5dp"
+                    android:textSize="12dp"
+                    android:text="@string/BotaoDesejarCarta"
+                    />
+            </TableRow>
+
+            <TableRow
+                android:id="@+id/btn_editar_qtd_card1"
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:layout_weight="1"
+                android:visibility="gone"
+                >
+                <TextView
+                    android:id="@+id/txt_card_qtd1"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:padding="5dp"
+                    android:textAlignment="gravity"
+                    android:gravity="center"
+                    android:textSize="16dp"
+                    android:textColor="@color/cinzaClaro"
+                    />
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    android:textAlignment="gravity"
+                    android:gravity="center_vertical"
+                    android:textColor="@color/cinzaClaro"
+                    android:padding="5dp"
+                    android:textSize="12dp"
+                    android:text="@string/BotaoEditarQuantidade"
+                    />
+            </TableRow>
+
+
+            <TableRow
+                android:id="@+id/btn_deck_card"
+                android:layout_height="match_parent"
+                android:layout_width="match_parent"
+                android:layout_margin="5dp"
+                android:layout_weight="1"
+                android:background="@color/cinzaEscuro"
+                >
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:padding="5dp"
+                    android:src="@drawable/ic_edit_deck_contador" />
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="5"
+                    android:textAlignment="gravity"
+                    android:gravity="center_vertical"
+                    android:textColor="@color/cinzaClaro"
+                    android:padding="5dp"
+                    android:textSize="12dp"
+                    android:text="@string/BotaoAdicionarCartaEmDeck"
+                    />
+            </TableRow>
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/card_img"
+            android:layout_alignParentTop="true"
+            app:layout_widthPercent="50%"
+            android:layout_height="220dp"
+            android:adjustViewBounds="false"
+            android:padding="10dp"
+            />
+    </android.support.percent.PercentRelativeLayout>
+
+
+</android.support.v4.widget.NestedScrollView>

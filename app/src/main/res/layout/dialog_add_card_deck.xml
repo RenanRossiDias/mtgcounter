@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:background="@color/transparente"
+    android:gravity="center"
+    >
+
+    <LinearLayout
+        android:id="@+id/ll_dialog_body"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingEnd="@dimen/PaddingIconesContador"
+        android:paddingStart="@dimen/PaddingIconesContador"
+        android:paddingBottom="@dimen/PaddingIconesActivityBar"
+        style="@style/CardAzul"
+        >
+
+
+            <TextView
+                android:id="@+id/txt_titulo_add_card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/AdicionarCardDeckTitulo"
+                android:padding="@dimen/PaddingIconesActivityBar"
+                style="@style/MtgcTextView5centered"
+                />
+
+        <TextView
+            android:id="@+id/txt_card_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="@dimen/PaddingIconesActivityBar"
+            style="@style/MtgcTextView2branco"
+            />
+        <TextView
+            android:id="@+id/txt_card_set"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            style="@style/MtgcTextView2"
+            />
+        </LinearLayout>
+
+        <TableRow
+            android:id="@+id/tr_add_deck_mini_deck"
+            android:layout_below="@id/ll_dialog_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/MargemLateralCard"
+            android:layout_marginEnd="@dimen/MargemLateralCard"
+            >
+            <android.support.v7.widget.RecyclerView
+                android:id="@+id/rv_mini_decks"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:isScrollContainer="true"
+                android:scrollbarFadeDuration="400"
+                android:layout_gravity="center"
+                android:paddingStart="@dimen/MargemMinimaCardMetade"
+                android:paddingEnd="@dimen/MargemMinimaCardMetade"
+                android:scrollbarSize="6dp"
+                android:scrollbarThumbHorizontal="@drawable/scrollbar"
+                android:scrollbars="horizontal"
+                />
+            <TextView
+                android:id="@+id/txt_add_deck_mini_deck"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:padding="10dp"
+                android:text="@string/SemDecksParaExibir"
+                android:textAlignment="gravity"
+                android:textColor="@color/branco"
+                android:textSize="10dp"
+                android:visibility="gone"
+                />
+        </TableRow>
+
+
+    <TableRow
+        android:layout_below="@id/tr_add_deck_mini_deck"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/MargemMinimaCard"
+        android:layout_marginStart="@dimen/MargemLateralCard"
+        android:layout_marginEnd="@dimen/MargemLateralCard"
+        >
+
+        <ImageView
+            android:id="@+id/img_btn_voltar"
+            style="@style/BtnAlertVoltar"
+            />
+
+        <ImageView
+            android:id="@+id/img_btn_ok"
+            style="@style/BtnAlertOk"
+            />
+
+    </TableRow>
+
+
+
+
+</RelativeLayout>

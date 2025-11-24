@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:orientation="vertical"
+>
+
+<LinearLayout
+   style="@style/MtgcCardAlert"
+    >
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+        <TextView
+            style="@style/MtgcTitleAlert"
+            android:text="@string/AlertConfigJogador"
+            />
+    </TableRow>
+
+
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="50dp">
+
+        <EditText
+            android:id="@+id/edit_nome_jogador"
+            android:layout_width="0dp"
+            android:layout_weight="4"
+            android:layout_height="match_parent"
+            android:background="@color/sombra"
+            android:gravity="center_vertical"
+            android:hint="@string/AlertNomeJogador"
+            android:paddingStart="6dp"
+            android:textAlignment="gravity"
+            android:textCursorDrawable="@drawable/cursor_branco"
+            android:textColor="@color/branco"
+            android:textColorHint="@color/cinzaClaro"
+
+            android:textSize="12dp"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/btn_clear_data_alert"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/bg_add_deck_btn"
+            android:gravity="center"
+            android:padding="16dp"
+            android:src="@drawable/ic_restartcounter" />
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="10dp">
+
+        <View />
+    </TableRow>
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="50dp">
+
+        <AutoCompleteTextView
+            android:id="@+id/edit_deck_jogador"
+            android:digits="@string/LimitarParaTipoAlfaNumérico"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="4"
+            android:background="@color/sombra"
+            android:gravity="center_vertical"
+            android:hint="@string/AlertSelecioneDeck"
+            android:paddingStart="6dp"
+            android:textAlignment="gravity"
+            android:textCursorDrawable="@drawable/cursor_branco"
+            android:textColor="@color/branco"
+            android:textColorHint="@color/cinzaClaro"
+            android:textSize="12dp"
+            android:scrollbarStyle="insideInset"
+            android:scrollbarSize="10dp"
+            android:completionThreshold="1"
+            android:dropDownHeight="130dp"
+            android:popupBackground="@color/transparente"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/btn_add_deck_alert"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/bg_add_deck_btn"
+            android:gravity="center"
+            android:src="@drawable/ic_add"
+            android:padding="16dp"
+
+            android:textStyle="bold" />
+    </TableRow>
+
+</LinearLayout>
+
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/MargemMinimaCard"
+        android:layout_marginStart="@dimen/MargemLateralCard"
+        android:layout_marginEnd="@dimen/MargemLateralCard"
+        >
+
+        <ImageView
+            android:id="@+id/img_btn_voltar"
+            style="@style/BtnAlertVoltar"
+            />
+
+        <ImageView
+            android:id="@+id/img_btn_ok"
+            style="@style/BtnAlertOk"
+            />
+
+    </TableRow>
+
+</LinearLayout>

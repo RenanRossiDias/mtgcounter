@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_gravity="center_vertical"
+    android:layout_height="wrap_content">
+
+
+    <RelativeLayout
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        style="@style/CardAzul"
+        android:padding="@dimen/PaddingIconesTypesBar"
+        >
+
+        <TextView
+            android:id="@+id/txt_mes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            style="@style/MtgcTextView5"
+
+            />
+        <TextView
+            android:id="@+id/txt_ano"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txt_mes"
+            android:layout_centerHorizontal="true"
+            style="@style/MtgcTextView2branco"
+
+            />
+
+
+
+        <TextView
+            android:id="@+id/txt_registros"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/MtgcTextView1centered"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+
+            />
+
+        <TextView
+            android:id="@+id/txt_qtd_registros"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_above="@id/txt_registros"
+            android:layout_centerHorizontal="true"
+            style="@style/MtgcTextView1"
+
+            />
+
+    </RelativeLayout>
+
+</FrameLayout>

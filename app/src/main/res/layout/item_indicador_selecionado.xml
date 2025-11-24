@@ -1,0 +1,5 @@
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/QuadradoBarraIndicadoresSelecionado"
+    android:layout_height="@dimen/QuadradoBarraIndicadoresSelecionado"
+    android:background="@drawable/ic_mtgc_base"
+    />

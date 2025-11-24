@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    >
+
+
+    <FrameLayout
+        android:id="@+id/frag_container"
+        android:layout_below="@+id/tr_main_side"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="-30dp"
+        />
+
+
+    <TableRow
+        android:id="@+id/tr_sub_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/CardCinza"
+        >
+        <TextView
+            android:id="@+id/txt_header_estats"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            style="@style/MtgcTextView2branco"
+            android:text="@string/CartasDeckTitulo"
+            />
+    </TableRow>
+
+    <View
+        android:layout_below="@id/tr_sub_header"
+        android:layout_marginStart="@dimen/MargemLateralCard"
+        android:layout_marginEnd="@dimen/MargemLateralCard"
+        style="@style/SombraCardBaixa"
+        />
+
+    <TableRow
+       android:id="@id/tr_main_side"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tr_sub_header"
+        android:layout_marginTop="@dimen/MargemMinimaCard"
+        android:padding="@dimen/PaddingIconesActivityBar"
+        style="@style/CardCinza"
+        >
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            >
+            <TextView
+                android:id="@+id/txt_mainboard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/DeckMainBoard"
+                android:padding="@dimen/PaddingIconesActivityBar"
+                style="@style/MtgcTextView2"
+                />
+            <TextView
+                android:id="@+id/txt_qtd_mainboard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/PaddingIconesActivityBar"
+                style="@style/MtgcTextViewIndicador"
+                />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            >
+            <TextView
+                android:id="@+id/txt_sideboard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/DeckSideboard"
+                android:padding="@dimen/PaddingIconesActivityBar"
+                style="@style/MtgcTextView2"
+                />
+            <TextView
+                android:id="@+id/txt_qtd_sideboard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="@dimen/PaddingIconesActivityBar"
+                style="@style/MtgcTextViewIndicador"
+                />
+        </LinearLayout>
+    </TableRow>
+
+
+
+    <View
+        android:layout_below="@id/tr_main_side"
+        android:layout_marginStart="@dimen/MargemLateralCard"
+        android:layout_marginEnd="@dimen/MargemLateralCard"
+        style="@style/SombraCardAlta"
+        />
+
+
+</RelativeLayout>

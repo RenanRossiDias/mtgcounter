@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/preto"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="9"
+        android:orientation="horizontal"
+        android:weightSum="10">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="2"
+            android:orientation="vertical"
+            android:weightSum="4">
+
+            <Button
+                android:id="@+id/vida_add5"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_life_buttons"
+                android:text="+5"
+                android:textColor="@color/cinzaClaro"
+                android:textSize="17dp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/vida_add1"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_life_buttons"
+                android:text="+1"
+                android:textColor="@color/cinzaClaro"
+                android:textSize="17dp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/vida_dim1"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_life_buttons"
+                android:text="-1"
+                android:textColor="@color/cinzaClaro"
+                android:textSize="17dp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/vida_dim5"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_life_buttons"
+                android:text="-5"
+                android:textColor="@color/cinzaClaro"
+                android:textSize="17dp"
+                android:textStyle="bold" />
+
+
+        </LinearLayout>
+
+        <android.support.percent.PercentRelativeLayout xmlns:percent="http://schemas.android.com/apk/res-auto"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="6">
+
+            <LinearLayout
+                android:id="@+id/cabeçalhoJogador"
+                android:layout_width="match_parent"
+                android:background="@drawable/bg_cabecalho_trans"
+                android:orientation="vertical"
+                percent:layout_heightPercent="20%">
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+
+                    >
+
+                    <ImageView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:padding="3dp"
+                        android:src="@drawable/ic_player_mini" />
+
+                    <TextView
+                        android:id="@+id/nome_jogador"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="4"
+                        android:gravity="center_vertical"
+                        android:maxLines="1"
+                        android:paddingEnd="4dp"
+                        android:paddingStart="4dp"
+                        android:text="Teste"
+                        android:textAlignment="gravity"
+                        android:textAllCaps="false"
+                        android:textColor="@color/cinzaClaro"
+                        android:textSize="17dp" />
+
+                    <ImageView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:padding="3dp"
+                        android:src="@drawable/ic_turn_mini" />
+
+                    <TextView
+                        android:id="@+id/rodada"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:gravity="center"
+                        android:text="T"
+                        android:textAlignment="gravity"
+                        android:textAllCaps="false"
+                        android:textColor="@color/branco"
+                        android:textSize="17dp"
+                        android:textStyle="italic" />
+
+                </TableRow>
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1">
+
+                    <ImageView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:padding="3dp"
+                        android:src="@drawable/ic_edit_deck_contador" />
+
+                    <TextView
+                        android:id="@+id/nome_deck"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="6"
+                        android:ellipsize="marquee"
+                        android:fadingEdge="horizontal"
+                        android:gravity="center_vertical"
+                        android:marqueeRepeatLimit="marquee_forever"
+                        android:maxLines="1"
+                        android:paddingStart="4dp"
+                        android:scrollHorizontally="true"
+                        android:singleLine="true"
+                        android:text="Teste"
+                        android:textAlignment="gravity"
+                        android:textAllCaps="false"
+                        android:textColor="@color/cinzaClaro"
+                        android:textSize="17dp"
+                        android:textStyle="italic" />
+                </TableRow>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/container_vida"
+                android:layout_width="match_parent"
+                android:layout_below="@+id/cabeçalhoJogador"
+                android:layout_weight="2"
+                android:background="@color/cinzaEscuro"
+                percent:layout_heightPercent="55%"
+
+                >
+
+                <TextView
+                    android:id="@+id/vida"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:elevation="1dp"
+                    android:gravity="center"
+                    android:includeFontPadding="false"
+                    android:text="999"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/branco"
+                    android:textSize="120dp"
+                    />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/container_veneno"
+                android:layout_width="match_parent"
+                android:layout_below="@+id/container_vida"
+                android:background="@drawable/bg_trans_btn_veneno"
+                android:orientation="vertical"
+                percent:layout_heightPercent="26%">
+
+            </LinearLayout>
+
+
+            <TextView
+                android:id="@+id/veneno"
+                android:layout_alignBottom="@+id/container_veneno"
+                android:layout_width="wrap_content"
+                percent:layout_heightPercent="26%"
+                android:layout_centerInParent="true"
+                android:gravity="center"
+                android:includeFontPadding="false"
+                android:text="9"
+                android:textAlignment="gravity"
+                android:textColor="@color/poison"
+                android:textSize="50dp"
+            />
+
+
+        </android.support.percent.PercentRelativeLayout>
+
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="2"
+            android:gravity="bottom"
+            android:orientation="vertical">
+
+            <ListView
+                android:id="@+id/lista_historico"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/preto"
+                android:stackFromBottom="true"
+                android:transcriptMode="alwaysScroll">
+
+            </ListView>
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2.25"
+        android:orientation="horizontal"
+        android:weightSum="10">
+
+        <ImageButton
+            android:id="@+id/resetar_btn"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="2"
+            android:background="@drawable/bg_aux_buttons_contador"
+            android:padding="15dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_restartcounter" />
+
+        <LinearLayout
+            android:id="@+id/btn_passar_turno"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="6"
+            android:background="@color/azulEscuro"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/texto_turno"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="@string/ComeçarPorMim"
+                android:textAlignment="gravity"
+                android:textColor="@color/branco"
+                android:textSize="17dp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <FrameLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+
+                    />
+
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:padding="4dp"
+                    android:src="@drawable/ic_tempoturno_mini" />
+
+                <Chronometer
+                    android:id="@+id/tempoTurno"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="2"
+                    android:format="%s"
+                    android:gravity="center_vertical"
+                    android:textAlignment="gravity"
+                    android:textColor="@color/cinzaClaro"
+                    android:textSize="17dp" />
+
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/config_btn"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="2"
+            android:background="@drawable/bg_aux_buttons_contador"
+            android:padding="15dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_settings_black_24dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

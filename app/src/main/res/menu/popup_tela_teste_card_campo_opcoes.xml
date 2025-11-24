@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/card_zoom"
+        android:title="@string/PopupCardZoom"
+        />
+    <item
+        android:id="@+id/card_virar"
+        android:title="@string/PopupTap"
+        />
+    <item
+        android:id="@+id/card_addcontador"
+        android:title="@string/PopupContadorAdicionar"
+     />
+    <item
+        android:id="@+id/card_rmvcontador"
+        android:title="@string/PopupContadorReduzir"
+      />
+</menu>

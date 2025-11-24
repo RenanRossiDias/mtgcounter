@@ -1,0 +1,546 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/frag_busca_cartas"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+
+
+    <ScrollView
+        android:id="@+id/scroll_busca_cartas"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="@dimen/DistanciaTopActivityBar"
+            >
+
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/CardCinza">
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <EditText
+                        android:id="@+id/edt_nome_carta"
+                        android:layout_width="match_parent"
+                        android:layout_height="80dp"
+                        android:layout_weight="1"
+                        android:hint="@string/BuscaCartasHintNome"
+                        android:layout_margin="10dp"
+                        android:inputType="textCapWords"
+                        android:paddingStart="20dp"
+                        android:singleLine="true"
+                        android:textColor="@color/branco"
+                        android:textColorHint="@color/cinzaClaro"
+                        android:textCursorDrawable="@drawable/cursor_branco"
+                        android:textSize="12dp" />
+
+                </TableRow>
+
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/edit_tipo_carta"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_weight="1"
+                        android:layout_margin="10dp"
+                        android:hint="@string/BuscaCartasHintTipo"
+                        android:inputType="textCapWords"
+                        android:paddingStart="20dp"
+                        android:singleLine="true"
+                        android:textColor="@color/branco"
+                        android:textColorHint="@color/cinzaClaro"
+                        android:textCursorDrawable="@drawable/cursor_branco"
+                        android:textSize="12dp" />
+
+                    <EditText
+                        android:id="@+id/edit_subtipo_carta"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_weight="1"
+                        android:layout_margin="10dp"
+                        android:hint="@string/BuscaCartasHintSubtipo"
+                        android:inputType="textCapWords"
+                        android:paddingStart="20dp"
+                        android:singleLine="true"
+                        android:textColor="@color/branco"
+                        android:textColorHint="@color/cinzaClaro"
+                        android:textCursorDrawable="@drawable/cursor_branco"
+                        android:textSize="12dp" />
+                </TableRow>
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <EditText
+                        android:id="@+id/edit_regras_carta"
+                        android:layout_width="match_parent"
+                        android:layout_height="70dp"
+                        android:layout_weight="1"
+                        android:layout_margin="10dp"
+                        android:hint="@string/BuscaCartasHintTexto"
+                        android:inputType="text"
+                        android:paddingStart="20dp"
+                        android:singleLine="true"
+                        android:textColor="@color/branco"
+                        android:textColorHint="@color/cinzaClaro"
+                        android:textCursorDrawable="@drawable/cursor_branco"
+                        android:textSize="12dp" />
+
+                </TableRow>
+
+            </TableLayout>
+
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/CardCinza">
+
+
+                <TableRow
+                    android:id="@+id/tr_cores_container"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/btn_mana_branca"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_btn_cinza_to_azul"
+                        android:padding="10dp"
+                        android:src="@drawable/ic_mana_branca" />
+
+                    <ImageView
+                        android:id="@+id/btn_mana_verde"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_btn_cinza_to_azul"
+                        android:padding="10dp"
+                        android:src="@drawable/ic_mana_verde" />
+
+                    <ImageView
+                        android:id="@+id/btn_mana_azul"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_btn_cinza_to_azul"
+                        android:padding="10dp"
+                        android:src="@drawable/ic_mana_azul" />
+
+                    <ImageView
+                        android:id="@+id/btn_mana_vermelha"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_btn_cinza_to_azul"
+                        android:padding="10dp"
+                        android:src="@drawable/ic_mana_vermelha" />
+
+                    <ImageView
+                        android:id="@+id/btn_mana_preta"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_btn_cinza_to_azul"
+                        android:padding="10dp"
+                        android:src="@drawable/ic_mana_preta" />
+                </TableRow>
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Spinner
+                        android:id="@+id/spinner_mana_tipo"
+                        android:layout_width="0dp"
+                        android:layout_height="60dp"
+                        android:layout_weight="1"
+                        android:background="@color/transparente"
+                        >
+
+                    </Spinner>
+
+                </TableRow>
+
+            </TableLayout>
+
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/MargemMinimaCard"
+                style="@style/CardCinza">
+
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="2"
+                        android:gravity="center_vertical"
+                        android:paddingStart="20dp"
+                        android:text="@string/BuscaCartasCMC"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco"
+                        android:textSize="12dp" />
+
+                    <Spinner
+                        android:id="@+id/spinner_cmc"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@color/transparente"
+                        android:padding="0dp">
+
+                    </Spinner>
+
+                    <EditText
+                        android:id="@+id/edit_cmc"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_weight="2"
+                        android:digits="@string/LimitarParaTipoNumérico"
+                        android:gravity="center"
+                        android:hint="@string/BuscaCartasCMC"
+                        android:singleLine="true"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco"
+                        android:textCursorDrawable="@drawable/cursor_branco"
+                        android:textColorHint="@color/cinzaClaro"
+                        android:textSize="12dp" />
+                </TableRow>
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_weight="2"
+                        android:gravity="center_vertical"
+                        android:paddingStart="20dp"
+                        android:text="@string/BuscaCartasForça"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco"
+                        android:textSize="12dp" />
+
+                    <Spinner
+                        android:id="@+id/spinner_força"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@color/transparente"
+                        android:padding="0dp">
+
+                    </Spinner>
+
+                    <EditText
+                        android:id="@+id/edit_força"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="2"
+                        android:digits="@string/LimitarParaTipoEspecialNumérico"
+                        android:gravity="center"
+                        android:hint="@string/BuscaCartasForça"
+                        android:singleLine="true"
+                        android:textAlignment="gravity"
+                        android:textCursorDrawable="@drawable/cursor_branco"
+                        android:textColor="@color/branco"
+                        android:textColorHint="@color/cinzaClaro"
+                        android:textSize="12dp" />
+                </TableRow>
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_weight="2"
+                        android:gravity="center_vertical"
+                        android:paddingStart="20dp"
+                        android:text="@string/BuscaCartasResistência"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco"
+                        android:textSize="12dp" />
+
+                    <Spinner
+                        android:id="@+id/spinner_resistencia"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:background="@color/transparente"
+                        android:padding="0dp">
+
+                    </Spinner>
+
+                    <EditText
+                        android:id="@+id/edit_resistencia"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="2"
+                        android:digits="@string/LimitarParaTipoEspecialNumérico"
+                        android:gravity="center"
+                        android:hint="@string/BuscaCartasResistência"
+                        android:textCursorDrawable="@drawable/cursor_branco"
+                        android:singleLine="true"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco"
+                        android:textColorHint="@color/cinzaClaro"
+                        android:textSize="12dp" />
+                </TableRow>
+            </TableLayout>
+
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/MargemMinimaCard"
+                style="@style/CardCinza">
+
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="4"
+                        android:gravity="center_vertical"
+                        android:paddingStart="20dp"
+                        android:text="@string/BuscaCartasRaridade"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco"
+                        android:textSize="12dp" />
+
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="5"
+                        android:orientation="vertical">
+
+
+                            <CheckBox
+                                android:id="@+id/check_comum"
+                                android:layout_width="match_parent"
+                                android:layout_height="50dp"
+                                android:buttonTint="@color/cinzaClaro"
+                                android:checked="true"
+                                android:gravity="center"
+                                android:shadowColor="@color/cinzaClaro"
+                                android:text="@string/RaridadeComum"
+                                android:textColor="@color/cinzaClaro"
+                                android:textSize="12dp"
+                                />
+
+
+                            <CheckBox
+                                android:id="@+id/check_incomum"
+                                android:layout_width="match_parent"
+                                android:layout_height="50dp"
+                                android:buttonTint="@color/cinzaClaro"
+                                android:checked="true"
+                                android:gravity="center"
+                                android:shadowColor="@color/cinzaClaro"
+                                android:text="@string/RaridadeIncomum"
+                                android:textColor="@color/cinzaClaro"
+                                android:textSize="12dp"
+                                />
+
+
+
+
+                            <CheckBox
+                                android:id="@+id/check_rara"
+                                android:layout_width="match_parent"
+                                android:layout_height="50dp"
+                                android:buttonTint="@color/cinzaClaro"
+                                android:checked="true"
+                                android:gravity="center"
+                                android:shadowColor="@color/cinzaClaro"
+                                android:text="@string/RaridadeRara"
+                                android:textColor="@color/cinzaClaro"
+                                android:textSize="12dp"
+                                />
+
+                            <CheckBox
+                                android:id="@+id/check_lendaria"
+                                android:layout_width="match_parent"
+                                android:layout_height="50dp"
+                                android:buttonTint="@color/cinzaClaro"
+                                android:checked="true"
+                                android:gravity="center"
+                                android:shadowColor="@color/cinzaClaro"
+                                android:text="@string/RaridadeMythicRare"
+                                android:textColor="@color/cinzaClaro"
+                                android:textSize="12dp"
+                                />
+
+
+                            <CheckBox
+                                android:id="@+id/check_special"
+                                android:layout_width="match_parent"
+                                android:layout_height="50dp"
+                                android:buttonTint="@color/cinzaClaro"
+                                android:checked="true"
+                                android:gravity="center"
+                                android:shadowColor="@color/cinzaClaro"
+                                android:text="@string/RaridadeEspecial"
+                                android:textColor="@color/cinzaClaro"
+                                android:textSize="12dp"
+                                />
+
+
+                    </LinearLayout>
+
+
+                </TableRow>
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+
+                </TableRow>
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+
+                </TableRow>
+            </TableLayout>
+
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/MargemMinimaCard"
+                style="@style/CardCinza">
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:baselineAligned="false"
+                    android:orientation="horizontal"
+                    android:paddingBottom="3dp"
+                    android:paddingTop="3dp">
+
+                    <Button
+                        android:id="@+id/btn_formato"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_margin="3dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_btn_cinza_to_azul"
+                        android:gravity="center"
+                        android:text="@string/BuscaCartasFormato"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco"
+                        android:textSize="12dp"
+                        android:textStyle="bold" />
+
+                    <Button
+                        android:id="@+id/btn_coleção"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_margin="3dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_btn_cinza_to_azul"
+                        android:gravity="center"
+                        android:text="@string/BuscaCartasColeção"
+                        android:textAlignment="gravity"
+                        android:textColor="@color/branco"
+                        android:textSize="12dp"
+                        android:textStyle="bold" />
+
+                </TableRow>
+
+            </TableLayout>
+
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/MargemMinimaCard"
+                android:layout_marginBottom="@dimen/MargemLateralCard"
+                style="@style/CardCinza">
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/edit_txt_ilustrativo"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_weight="1"
+                        android:background="@color/transparente"
+                        android:hint="@string/BuscaCartasHintTextoIlustrativo"
+                        android:inputType="textCapWords"
+                        android:paddingStart="20dp"
+                        android:textCursorDrawable="@drawable/cursor_branco"
+                        android:singleLine="true"
+                        android:textSize="12dp"
+                        android:textColorHint="@color/cinzaClaro" />
+                </TableRow>
+
+                <TableRow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/edit_artista"
+                        android:layout_width="0dp"
+                        android:layout_height="70dp"
+                        android:layout_weight="1"
+                        android:background="@color/transparente"
+                        android:hint="@string/BuscaCartasHintArtista"
+                        android:inputType="textCapWords"
+                        android:textCursorDrawable="@drawable/cursor_branco"
+                        android:textSize="12dp"
+                        android:paddingStart="20dp"
+                        android:singleLine="true"
+                        android:textColorHint="@color/cinzaClaro" />
+                </TableRow>
+
+
+            </TableLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+
+    <ImageView
+        android:id="@+id/btn_resetar_pesquisa"
+        style="@style/ActySubBtnBottom"
+        android:src="@drawable/ic_resetar_campos_inativo"
+        />
+
+</RelativeLayout>

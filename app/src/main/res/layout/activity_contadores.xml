@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/activity_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:baselineAligned="false"
+    android:orientation="vertical">
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="5">
+
+        <fragment
+            android:tag="jogador_1"
+            android:id="@+id/Jogador2"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:name="com.renanrossi.mtgcounter.FragContador"
+            tools:layout="@layout/frag_contador" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="5">
+        <fragment
+            android:tag="jogador_2"
+            android:id="@+id/Jogador1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:name="com.renanrossi.mtgcounter.FragContador"
+            tools:layout="@layout/frag_contador" />
+    </FrameLayout>
+
+
+
+</LinearLayout>

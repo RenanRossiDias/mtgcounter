@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/fundo"
+    >
+
+
+  <com.renanrossi.mtgcounter.SwipedViewPager
+      android:id="@+id/viewCartaPager"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      />
+
+    <TextView
+        android:id="@+id/activity_header"
+        android:text="@string/BuscaCartasTitulo"
+        style="@style/MtgcActivityHeaderTextView"
+        />
+  <View
+      android:layout_below="@id/activity_header"
+      style="@style/SombraCardAltíssima"
+      />
+
+    <ImageView
+        android:id="@+id/btn_pesquisar_carta"
+        android:layout_width="@dimen/QuadradoIconePrincipalActivityBar"
+        android:layout_height="@dimen/QuadradoIconePrincipalActivityBar"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="@dimen/MargemIconeActivityBar"
+        android:background="@drawable/bg_round_menu_btn"
+        android:padding="20dp"
+        android:src="@drawable/ic_busca_cartas" />
+
+</RelativeLayout>

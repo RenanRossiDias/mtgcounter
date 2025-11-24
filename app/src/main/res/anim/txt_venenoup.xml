@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@android:anim/accelerate_decelerate_interpolator"
+    android:shareInterpolator="true"
+    android:fillBefore="true"
+    android:fillAfter="true"
+    android:fillEnabled="true"
+    >
+
+    <scale
+        android:duration="400"
+        android:pivotY="50%"
+        android:pivotX="50%"
+        android:fromYScale="100%"
+        android:fromXScale="100%"
+        android:toYScale="250%"
+        android:toXScale="250%"
+
+        />
+
+    <translate
+        android:duration="400"
+        android:fromYDelta="0"
+        android:toYDelta="-150%"
+        />
+
+
+
+</set>
