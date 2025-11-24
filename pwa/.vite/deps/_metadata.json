@@ -1,0 +1,52 @@
+{
+  "hash": "74b5b45d",
+  "configHash": "8926e60f",
+  "lockfileHash": "7a41e5d6",
+  "browserHash": "8e4b544d",
+  "optimized": {
+    "vue": {
+      "src": "../../node_modules/vue/dist/vue.runtime.esm-bundler.js",
+      "file": "vue.js",
+      "fileHash": "a98cdedd",
+      "needsInterop": false
+    },
+    "vuetify": {
+      "src": "../../node_modules/vuetify/lib/framework.js",
+      "file": "vuetify.js",
+      "fileHash": "65fee98e",
+      "needsInterop": false
+    },
+    "vuetify/components": {
+      "src": "../../node_modules/vuetify/lib/components/index.js",
+      "file": "vuetify_components.js",
+      "fileHash": "6f61976b",
+      "needsInterop": false
+    },
+    "vuetify/directives": {
+      "src": "../../node_modules/vuetify/lib/directives/index.js",
+      "file": "vuetify_directives.js",
+      "fileHash": "81044d39",
+      "needsInterop": false
+    },
+    "vue-router": {
+      "src": "../../node_modules/vue-router/dist/vue-router.mjs",
+      "file": "vue-router.js",
+      "fileHash": "c7928836",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-TFJQH36U": {
+      "file": "chunk-TFJQH36U.js"
+    },
+    "chunk-R45IPZUL": {
+      "file": "chunk-R45IPZUL.js"
+    },
+    "chunk-INVNW432": {
+      "file": "chunk-INVNW432.js"
+    },
+    "chunk-VYFZJ6WO": {
+      "file": "chunk-VYFZJ6WO.js"
+    }
+  }
+}
